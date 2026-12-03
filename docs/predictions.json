@@ -1,432 +1,864 @@
-{"time": "2026-12-02T01:00:00", "predicted_temperature_2m": 12.85, "predicted_wind_speed_10m": 16.72, "method": "linear", "location": "London"}
-{"time": "2026-12-02T02:00:00", "predicted_temperature_2m": 12.51, "predicted_wind_speed_10m": 15.43, "method": "linear", "location": "London"}
-{"time": "2026-12-02T03:00:00", "predicted_temperature_2m": 12.38, "predicted_wind_speed_10m": 14.57, "method": "linear", "location": "London"}
-{"time": "2026-12-02T04:00:00", "predicted_temperature_2m": 12.44, "predicted_wind_speed_10m": 14.2, "method": "linear", "location": "London"}
-{"time": "2026-12-02T05:00:00", "predicted_temperature_2m": 12.68, "predicted_wind_speed_10m": 14.32, "method": "linear", "location": "London"}
-{"time": "2026-12-02T06:00:00", "predicted_temperature_2m": 13.05, "predicted_wind_speed_10m": 14.9, "method": "linear", "location": "London"}
-{"time": "2026-12-02T07:00:00", "predicted_temperature_2m": 13.54, "predicted_wind_speed_10m": 15.91, "method": "linear", "location": "London"}
-{"time": "2026-12-02T08:00:00", "predicted_temperature_2m": 14.08, "predicted_wind_speed_10m": 17.25, "method": "linear", "location": "London"}
-{"time": "2026-12-02T09:00:00", "predicted_temperature_2m": 14.64, "predicted_wind_speed_10m": 18.84, "method": "linear", "location": "London"}
-{"time": "2026-12-02T10:00:00", "predicted_temperature_2m": 15.18, "predicted_wind_speed_10m": 20.57, "method": "linear", "location": "London"}
-{"time": "2026-12-02T11:00:00", "predicted_temperature_2m": 15.65, "predicted_wind_speed_10m": 22.31, "method": "linear", "location": "London"}
-{"time": "2026-12-02T12:00:00", "predicted_temperature_2m": 16.01, "predicted_wind_speed_10m": 23.94, "method": "linear", "location": "London"}
-{"time": "2026-12-02T13:00:00", "predicted_temperature_2m": 16.25, "predicted_wind_speed_10m": 25.36, "method": "linear", "location": "London"}
-{"time": "2026-12-02T14:00:00", "predicted_temperature_2m": 16.35, "predicted_wind_speed_10m": 26.47, "method": "linear", "location": "London"}
-{"time": "2026-12-02T15:00:00", "predicted_temperature_2m": 16.29, "predicted_wind_speed_10m": 27.2, "method": "linear", "location": "London"}
-{"time": "2026-12-02T16:00:00", "predicted_temperature_2m": 16.08, "predicted_wind_speed_10m": 27.5, "method": "linear", "location": "London"}
-{"time": "2026-12-02T17:00:00", "predicted_temperature_2m": 15.74, "predicted_wind_speed_10m": 27.35, "method": "linear", "location": "London"}
-{"time": "2026-12-02T18:00:00", "predicted_temperature_2m": 15.3, "predicted_wind_speed_10m": 26.77, "method": "linear", "location": "London"}
-{"time": "2026-12-02T19:00:00", "predicted_temperature_2m": 14.77, "predicted_wind_speed_10m": 25.81, "method": "linear", "location": "London"}
-{"time": "2026-12-02T20:00:00", "predicted_temperature_2m": 14.21, "predicted_wind_speed_10m": 24.53, "method": "linear", "location": "London"}
-{"time": "2026-12-02T21:00:00", "predicted_temperature_2m": 13.65, "predicted_wind_speed_10m": 23.03, "method": "linear", "location": "London"}
-{"time": "2026-12-02T22:00:00", "predicted_temperature_2m": 13.14, "predicted_wind_speed_10m": 21.41, "method": "linear", "location": "London"}
-{"time": "2026-12-02T23:00:00", "predicted_temperature_2m": 12.71, "predicted_wind_speed_10m": 19.8, "method": "linear", "location": "London"}
-{"time": "2026-12-03T00:00:00", "predicted_temperature_2m": 12.39, "predicted_wind_speed_10m": 18.3, "method": "linear", "location": "London"}
-{"time": "2026-12-03T01:00:00", "predicted_temperature_2m": 12.2, "predicted_wind_speed_10m": 17.03, "method": "linear", "location": "London"}
-{"time": "2026-12-03T02:00:00", "predicted_temperature_2m": 12.18, "predicted_wind_speed_10m": 16.08, "method": "linear", "location": "London"}
-{"time": "2026-12-03T03:00:00", "predicted_temperature_2m": 12.31, "predicted_wind_speed_10m": 15.52, "method": "linear", "location": "London"}
-{"time": "2026-12-03T04:00:00", "predicted_temperature_2m": 12.6, "predicted_wind_speed_10m": 15.4, "method": "linear", "location": "London"}
-{"time": "2026-12-03T05:00:00", "predicted_temperature_2m": 13.03, "predicted_wind_speed_10m": 15.73, "method": "linear", "location": "London"}
-{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 13.57, "predicted_wind_speed_10m": 16.5, "method": "linear", "location": "London"}
-{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 14.19, "predicted_wind_speed_10m": 17.66, "method": "linear", "location": "London"}
-{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 14.85, "predicted_wind_speed_10m": 19.13, "method": "linear", "location": "London"}
-{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 15.51, "predicted_wind_speed_10m": 20.83, "method": "linear", "location": "London"}
-{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 16.13, "predicted_wind_speed_10m": 22.65, "method": "linear", "location": "London"}
-{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 16.67, "predicted_wind_speed_10m": 24.47, "method": "linear", "location": "London"}
-{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 17.1, "predicted_wind_speed_10m": 26.18, "method": "linear", "location": "London"}
-{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 17.39, "predicted_wind_speed_10m": 27.66, "method": "linear", "location": "London"}
-{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 17.53, "predicted_wind_speed_10m": 28.82, "method": "linear", "location": "London"}
-{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 17.51, "predicted_wind_speed_10m": 29.59, "method": "linear", "location": "London"}
-{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 17.34, "predicted_wind_speed_10m": 29.92, "method": "linear", "location": "London"}
-{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 17.03, "predicted_wind_speed_10m": 29.8, "method": "linear", "location": "London"}
-{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 16.6, "predicted_wind_speed_10m": 29.25, "method": "linear", "location": "London"}
-{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 16.1, "predicted_wind_speed_10m": 28.31, "method": "linear", "location": "London"}
-{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 15.56, "predicted_wind_speed_10m": 27.05, "method": "linear", "location": "London"}
-{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 15.01, "predicted_wind_speed_10m": 25.56, "method": "linear", "location": "London"}
-{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 14.51, "predicted_wind_speed_10m": 23.96, "method": "linear", "location": "London"}
-{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 14.08, "predicted_wind_speed_10m": 22.35, "method": "linear", "location": "London"}
-{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 13.77, "predicted_wind_speed_10m": 20.87, "method": "linear", "location": "London"}
-{"time": "2026-12-02T01:00:00", "predicted_temperature_2m": 12.76, "predicted_wind_speed_10m": 16.53, "method": "sma", "location": "London"}
-{"time": "2026-12-02T02:00:00", "predicted_temperature_2m": 12.33, "predicted_wind_speed_10m": 15.06, "method": "sma", "location": "London"}
-{"time": "2026-12-02T03:00:00", "predicted_temperature_2m": 12.11, "predicted_wind_speed_10m": 14.04, "method": "sma", "location": "London"}
-{"time": "2026-12-02T04:00:00", "predicted_temperature_2m": 12.1, "predicted_wind_speed_10m": 13.51, "method": "sma", "location": "London"}
-{"time": "2026-12-02T05:00:00", "predicted_temperature_2m": 12.25, "predicted_wind_speed_10m": 13.47, "method": "sma", "location": "London"}
-{"time": "2026-12-02T06:00:00", "predicted_temperature_2m": 12.55, "predicted_wind_speed_10m": 13.91, "method": "sma", "location": "London"}
-{"time": "2026-12-02T07:00:00", "predicted_temperature_2m": 12.96, "predicted_wind_speed_10m": 14.78, "method": "sma", "location": "London"}
-{"time": "2026-12-02T08:00:00", "predicted_temperature_2m": 13.44, "predicted_wind_speed_10m": 15.99, "method": "sma", "location": "London"}
-{"time": "2026-12-02T09:00:00", "predicted_temperature_2m": 13.93, "predicted_wind_speed_10m": 17.45, "method": "sma", "location": "London"}
-{"time": "2026-12-02T10:00:00", "predicted_temperature_2m": 14.4, "predicted_wind_speed_10m": 19.04, "method": "sma", "location": "London"}
-{"time": "2026-12-02T11:00:00", "predicted_temperature_2m": 14.8, "predicted_wind_speed_10m": 20.66, "method": "sma", "location": "London"}
-{"time": "2026-12-02T12:00:00", "predicted_temperature_2m": 15.1, "predicted_wind_speed_10m": 22.17, "method": "sma", "location": "London"}
-{"time": "2026-12-02T13:00:00", "predicted_temperature_2m": 15.28, "predicted_wind_speed_10m": 23.47, "method": "sma", "location": "London"}
-{"time": "2026-12-02T14:00:00", "predicted_temperature_2m": 15.31, "predicted_wind_speed_10m": 24.46, "method": "sma", "location": "London"}
-{"time": "2026-12-02T15:00:00", "predicted_temperature_2m": 15.18, "predicted_wind_speed_10m": 25.07, "method": "sma", "location": "London"}
-{"time": "2026-12-02T16:00:00", "predicted_temperature_2m": 14.92, "predicted_wind_speed_10m": 25.25, "method": "sma", "location": "London"}
-{"time": "2026-12-02T17:00:00", "predicted_temperature_2m": 14.51, "predicted_wind_speed_10m": 24.99, "method": "sma", "location": "London"}
-{"time": "2026-12-02T18:00:00", "predicted_temperature_2m": 14.0, "predicted_wind_speed_10m": 24.3, "method": "sma", "location": "London"}
-{"time": "2026-12-02T19:00:00", "predicted_temperature_2m": 13.42, "predicted_wind_speed_10m": 23.22, "method": "sma", "location": "London"}
-{"time": "2026-12-02T20:00:00", "predicted_temperature_2m": 12.8, "predicted_wind_speed_10m": 21.83, "method": "sma", "location": "London"}
-{"time": "2026-12-02T21:00:00", "predicted_temperature_2m": 12.18, "predicted_wind_speed_10m": 20.21, "method": "sma", "location": "London"}
-{"time": "2026-12-02T22:00:00", "predicted_temperature_2m": 11.6, "predicted_wind_speed_10m": 18.48, "method": "sma", "location": "London"}
-{"time": "2026-12-02T23:00:00", "predicted_temperature_2m": 11.11, "predicted_wind_speed_10m": 16.76, "method": "sma", "location": "London"}
-{"time": "2026-12-03T00:00:00", "predicted_temperature_2m": 10.73, "predicted_wind_speed_10m": 15.15, "method": "sma", "location": "London"}
-{"time": "2026-12-03T01:00:00", "predicted_temperature_2m": 10.48, "predicted_wind_speed_10m": 13.77, "method": "sma", "location": "London"}
-{"time": "2026-12-03T02:00:00", "predicted_temperature_2m": 10.4, "predicted_wind_speed_10m": 12.71, "method": "sma", "location": "London"}
-{"time": "2026-12-03T03:00:00", "predicted_temperature_2m": 10.47, "predicted_wind_speed_10m": 12.04, "method": "sma", "location": "London"}
-{"time": "2026-12-03T04:00:00", "predicted_temperature_2m": 10.7, "predicted_wind_speed_10m": 11.81, "method": "sma", "location": "London"}
-{"time": "2026-12-03T05:00:00", "predicted_temperature_2m": 11.07, "predicted_wind_speed_10m": 12.03, "method": "sma", "location": "London"}
-{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 11.55, "predicted_wind_speed_10m": 12.69, "method": "sma", "location": "London"}
-{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 12.11, "predicted_wind_speed_10m": 13.73, "method": "sma", "location": "London"}
-{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 12.71, "predicted_wind_speed_10m": 15.1, "method": "sma", "location": "London"}
-{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 13.31, "predicted_wind_speed_10m": 16.69, "method": "sma", "location": "London"}
-{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 13.87, "predicted_wind_speed_10m": 18.4, "method": "sma", "location": "London"}
-{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 14.35, "predicted_wind_speed_10m": 20.12, "method": "sma", "location": "London"}
-{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 14.72, "predicted_wind_speed_10m": 21.71, "method": "sma", "location": "London"}
-{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 14.95, "predicted_wind_speed_10m": 23.08, "method": "sma", "location": "London"}
-{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 15.03, "predicted_wind_speed_10m": 24.13, "method": "sma", "location": "London"}
-{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 14.95, "predicted_wind_speed_10m": 24.79, "method": "sma", "location": "London"}
-{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 14.72, "predicted_wind_speed_10m": 25.01, "method": "sma", "location": "London"}
-{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 14.35, "predicted_wind_speed_10m": 24.79, "method": "sma", "location": "London"}
-{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 13.86, "predicted_wind_speed_10m": 24.13, "method": "sma", "location": "London"}
-{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 13.3, "predicted_wind_speed_10m": 23.07, "method": "sma", "location": "London"}
-{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 12.69, "predicted_wind_speed_10m": 21.7, "method": "sma", "location": "London"}
-{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 12.09, "predicted_wind_speed_10m": 20.11, "method": "sma", "location": "London"}
-{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 11.53, "predicted_wind_speed_10m": 18.39, "method": "sma", "location": "London"}
-{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 11.04, "predicted_wind_speed_10m": 16.68, "method": "sma", "location": "London"}
-{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 10.67, "predicted_wind_speed_10m": 15.08, "method": "sma", "location": "London"}
-{"time": "2026-12-02T01:00:00", "predicted_temperature_2m": 12.82, "predicted_wind_speed_10m": 16.51, "method": "ema", "location": "London"}
-{"time": "2026-12-02T02:00:00", "predicted_temperature_2m": 12.44, "predicted_wind_speed_10m": 15.02, "method": "ema", "location": "London"}
-{"time": "2026-12-02T03:00:00", "predicted_temperature_2m": 12.27, "predicted_wind_speed_10m": 13.98, "method": "ema", "location": "London"}
-{"time": "2026-12-02T04:00:00", "predicted_temperature_2m": 12.29, "predicted_wind_speed_10m": 13.43, "method": "ema", "location": "London"}
-{"time": "2026-12-02T05:00:00", "predicted_temperature_2m": 12.48, "predicted_wind_speed_10m": 13.39, "method": "ema", "location": "London"}
-{"time": "2026-12-02T06:00:00", "predicted_temperature_2m": 12.81, "predicted_wind_speed_10m": 13.82, "method": "ema", "location": "London"}
-{"time": "2026-12-02T07:00:00", "predicted_temperature_2m": 13.24, "predicted_wind_speed_10m": 14.67, "method": "ema", "location": "London"}
-{"time": "2026-12-02T08:00:00", "predicted_temperature_2m": 13.73, "predicted_wind_speed_10m": 15.88, "method": "ema", "location": "London"}
-{"time": "2026-12-02T09:00:00", "predicted_temperature_2m": 14.24, "predicted_wind_speed_10m": 17.33, "method": "ema", "location": "London"}
-{"time": "2026-12-02T10:00:00", "predicted_temperature_2m": 14.72, "predicted_wind_speed_10m": 18.92, "method": "ema", "location": "London"}
-{"time": "2026-12-02T11:00:00", "predicted_temperature_2m": 15.14, "predicted_wind_speed_10m": 20.53, "method": "ema", "location": "London"}
-{"time": "2026-12-02T12:00:00", "predicted_temperature_2m": 15.45, "predicted_wind_speed_10m": 22.04, "method": "ema", "location": "London"}
-{"time": "2026-12-02T13:00:00", "predicted_temperature_2m": 15.63, "predicted_wind_speed_10m": 23.34, "method": "ema", "location": "London"}
-{"time": "2026-12-02T14:00:00", "predicted_temperature_2m": 15.67, "predicted_wind_speed_10m": 24.33, "method": "ema", "location": "London"}
-{"time": "2026-12-02T15:00:00", "predicted_temperature_2m": 15.55, "predicted_wind_speed_10m": 24.94, "method": "ema", "location": "London"}
-{"time": "2026-12-02T16:00:00", "predicted_temperature_2m": 15.29, "predicted_wind_speed_10m": 25.12, "method": "ema", "location": "London"}
-{"time": "2026-12-02T17:00:00", "predicted_temperature_2m": 14.89, "predicted_wind_speed_10m": 24.85, "method": "ema", "location": "London"}
-{"time": "2026-12-02T18:00:00", "predicted_temperature_2m": 14.39, "predicted_wind_speed_10m": 24.16, "method": "ema", "location": "London"}
-{"time": "2026-12-02T19:00:00", "predicted_temperature_2m": 13.81, "predicted_wind_speed_10m": 23.08, "method": "ema", "location": "London"}
-{"time": "2026-12-02T20:00:00", "predicted_temperature_2m": 13.19, "predicted_wind_speed_10m": 21.68, "method": "ema", "location": "London"}
-{"time": "2026-12-02T21:00:00", "predicted_temperature_2m": 12.57, "predicted_wind_speed_10m": 20.07, "method": "ema", "location": "London"}
-{"time": "2026-12-02T22:00:00", "predicted_temperature_2m": 12.0, "predicted_wind_speed_10m": 18.34, "method": "ema", "location": "London"}
-{"time": "2026-12-02T23:00:00", "predicted_temperature_2m": 11.5, "predicted_wind_speed_10m": 16.61, "method": "ema", "location": "London"}
-{"time": "2026-12-03T00:00:00", "predicted_temperature_2m": 11.12, "predicted_wind_speed_10m": 15.0, "method": "ema", "location": "London"}
-{"time": "2026-12-03T01:00:00", "predicted_temperature_2m": 10.88, "predicted_wind_speed_10m": 13.62, "method": "ema", "location": "London"}
-{"time": "2026-12-03T02:00:00", "predicted_temperature_2m": 10.8, "predicted_wind_speed_10m": 12.56, "method": "ema", "location": "London"}
-{"time": "2026-12-03T03:00:00", "predicted_temperature_2m": 10.87, "predicted_wind_speed_10m": 11.89, "method": "ema", "location": "London"}
-{"time": "2026-12-03T04:00:00", "predicted_temperature_2m": 11.1, "predicted_wind_speed_10m": 11.66, "method": "ema", "location": "London"}
-{"time": "2026-12-03T05:00:00", "predicted_temperature_2m": 11.47, "predicted_wind_speed_10m": 11.88, "method": "ema", "location": "London"}
-{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 11.95, "predicted_wind_speed_10m": 12.54, "method": "ema", "location": "London"}
-{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 12.51, "predicted_wind_speed_10m": 13.59, "method": "ema", "location": "London"}
-{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 13.11, "predicted_wind_speed_10m": 14.95, "method": "ema", "location": "London"}
-{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 13.71, "predicted_wind_speed_10m": 16.55, "method": "ema", "location": "London"}
-{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 14.27, "predicted_wind_speed_10m": 18.26, "method": "ema", "location": "London"}
-{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 14.76, "predicted_wind_speed_10m": 19.97, "method": "ema", "location": "London"}
-{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 15.13, "predicted_wind_speed_10m": 21.56, "method": "ema", "location": "London"}
-{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 15.36, "predicted_wind_speed_10m": 22.93, "method": "ema", "location": "London"}
-{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 15.44, "predicted_wind_speed_10m": 23.98, "method": "ema", "location": "London"}
-{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 15.36, "predicted_wind_speed_10m": 24.64, "method": "ema", "location": "London"}
-{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 15.12, "predicted_wind_speed_10m": 24.86, "method": "ema", "location": "London"}
-{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 14.75, "predicted_wind_speed_10m": 24.64, "method": "ema", "location": "London"}
-{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 14.27, "predicted_wind_speed_10m": 23.98, "method": "ema", "location": "London"}
-{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 13.7, "predicted_wind_speed_10m": 22.92, "method": "ema", "location": "London"}
-{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 13.1, "predicted_wind_speed_10m": 21.55, "method": "ema", "location": "London"}
-{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 12.5, "predicted_wind_speed_10m": 19.96, "method": "ema", "location": "London"}
-{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 11.93, "predicted_wind_speed_10m": 18.24, "method": "ema", "location": "London"}
-{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 11.45, "predicted_wind_speed_10m": 16.53, "method": "ema", "location": "London"}
-{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 11.08, "predicted_wind_speed_10m": 14.94, "method": "ema", "location": "London"}
-{"time": "2026-12-02T12:00:00", "predicted_temperature_2m": 27.54, "predicted_wind_speed_10m": 12.0, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-02T13:00:00", "predicted_temperature_2m": 26.87, "predicted_wind_speed_10m": 14.04, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-02T14:00:00", "predicted_temperature_2m": 26.15, "predicted_wind_speed_10m": 15.64, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-02T15:00:00", "predicted_temperature_2m": 25.36, "predicted_wind_speed_10m": 16.7, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-02T16:00:00", "predicted_temperature_2m": 24.48, "predicted_wind_speed_10m": 17.19, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-02T17:00:00", "predicted_temperature_2m": 23.52, "predicted_wind_speed_10m": 17.09, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-02T18:00:00", "predicted_temperature_2m": 22.5, "predicted_wind_speed_10m": 16.42, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-02T19:00:00", "predicted_temperature_2m": 21.44, "predicted_wind_speed_10m": 15.25, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-02T20:00:00", "predicted_temperature_2m": 20.39, "predicted_wind_speed_10m": 13.66, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-02T21:00:00", "predicted_temperature_2m": 19.38, "predicted_wind_speed_10m": 11.78, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-02T22:00:00", "predicted_temperature_2m": 18.45, "predicted_wind_speed_10m": 9.74, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-02T23:00:00", "predicted_temperature_2m": 17.66, "predicted_wind_speed_10m": 7.68, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T00:00:00", "predicted_temperature_2m": 17.02, "predicted_wind_speed_10m": 5.76, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T01:00:00", "predicted_temperature_2m": 16.58, "predicted_wind_speed_10m": 4.1, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T02:00:00", "predicted_temperature_2m": 16.34, "predicted_wind_speed_10m": 2.82, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T03:00:00", "predicted_temperature_2m": 16.31, "predicted_wind_speed_10m": 2.01, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T04:00:00", "predicted_temperature_2m": 16.48, "predicted_wind_speed_10m": 1.73, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T05:00:00", "predicted_temperature_2m": 16.83, "predicted_wind_speed_10m": 2.0, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 17.32, "predicted_wind_speed_10m": 2.8, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 17.92, "predicted_wind_speed_10m": 4.06, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 18.58, "predicted_wind_speed_10m": 5.72, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 19.24, "predicted_wind_speed_10m": 7.65, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 19.86, "predicted_wind_speed_10m": 9.72, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 20.38, "predicted_wind_speed_10m": 11.79, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 20.78, "predicted_wind_speed_10m": 13.71, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 21.01, "predicted_wind_speed_10m": 15.36, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 21.06, "predicted_wind_speed_10m": 16.61, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 20.91, "predicted_wind_speed_10m": 17.39, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 20.59, "predicted_wind_speed_10m": 17.63, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 20.1, "predicted_wind_speed_10m": 17.32, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 19.48, "predicted_wind_speed_10m": 16.47, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 18.76, "predicted_wind_speed_10m": 15.15, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 17.99, "predicted_wind_speed_10m": 13.43, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 17.23, "predicted_wind_speed_10m": 11.44, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 16.51, "predicted_wind_speed_10m": 9.3, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 15.89, "predicted_wind_speed_10m": 7.17, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 15.41, "predicted_wind_speed_10m": 5.18, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 15.1, "predicted_wind_speed_10m": 3.46, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 14.97, "predicted_wind_speed_10m": 2.13, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 15.03, "predicted_wind_speed_10m": 1.29, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 15.28, "predicted_wind_speed_10m": 0.97, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 15.69, "predicted_wind_speed_10m": 1.21, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 16.24, "predicted_wind_speed_10m": 1.98, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 16.89, "predicted_wind_speed_10m": 3.22, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 17.58, "predicted_wind_speed_10m": 4.86, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 18.28, "predicted_wind_speed_10m": 6.78, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 18.93, "predicted_wind_speed_10m": 8.83, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 19.48, "predicted_wind_speed_10m": 10.89, "method": "linear", "location": "Sydney"}
-{"time": "2026-12-02T12:00:00", "predicted_temperature_2m": 27.72, "predicted_wind_speed_10m": 11.81, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-02T13:00:00", "predicted_temperature_2m": 27.22, "predicted_wind_speed_10m": 13.71, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-02T14:00:00", "predicted_temperature_2m": 26.65, "predicted_wind_speed_10m": 15.19, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-02T15:00:00", "predicted_temperature_2m": 25.99, "predicted_wind_speed_10m": 16.16, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-02T16:00:00", "predicted_temperature_2m": 25.22, "predicted_wind_speed_10m": 16.57, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-02T17:00:00", "predicted_temperature_2m": 24.36, "predicted_wind_speed_10m": 16.41, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-02T18:00:00", "predicted_temperature_2m": 23.43, "predicted_wind_speed_10m": 15.7, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-02T19:00:00", "predicted_temperature_2m": 22.46, "predicted_wind_speed_10m": 14.5, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-02T20:00:00", "predicted_temperature_2m": 21.48, "predicted_wind_speed_10m": 12.89, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-02T21:00:00", "predicted_temperature_2m": 20.53, "predicted_wind_speed_10m": 11.0, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-02T22:00:00", "predicted_temperature_2m": 19.67, "predicted_wind_speed_10m": 8.95, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-02T23:00:00", "predicted_temperature_2m": 18.93, "predicted_wind_speed_10m": 6.9, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T00:00:00", "predicted_temperature_2m": 18.36, "predicted_wind_speed_10m": 4.98, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T01:00:00", "predicted_temperature_2m": 17.96, "predicted_wind_speed_10m": 3.34, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T02:00:00", "predicted_temperature_2m": 17.77, "predicted_wind_speed_10m": 2.08, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T03:00:00", "predicted_temperature_2m": 17.79, "predicted_wind_speed_10m": 1.29, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T04:00:00", "predicted_temperature_2m": 18.0, "predicted_wind_speed_10m": 1.03, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T05:00:00", "predicted_temperature_2m": 18.39, "predicted_wind_speed_10m": 1.32, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 18.92, "predicted_wind_speed_10m": 2.15, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 19.56, "predicted_wind_speed_10m": 3.45, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 20.25, "predicted_wind_speed_10m": 5.13, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 20.95, "predicted_wind_speed_10m": 7.1, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 21.6, "predicted_wind_speed_10m": 9.2, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 22.17, "predicted_wind_speed_10m": 11.3, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 22.6, "predicted_wind_speed_10m": 13.26, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 22.86, "predicted_wind_speed_10m": 14.94, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 22.94, "predicted_wind_speed_10m": 16.23, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 22.84, "predicted_wind_speed_10m": 17.05, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 22.54, "predicted_wind_speed_10m": 17.33, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 22.09, "predicted_wind_speed_10m": 17.05, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 21.5, "predicted_wind_speed_10m": 16.25, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 20.81, "predicted_wind_speed_10m": 14.96, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 20.08, "predicted_wind_speed_10m": 13.28, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 19.35, "predicted_wind_speed_10m": 11.33, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 18.66, "predicted_wind_speed_10m": 9.24, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 18.08, "predicted_wind_speed_10m": 7.14, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 17.63, "predicted_wind_speed_10m": 5.19, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 17.34, "predicted_wind_speed_10m": 3.51, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 17.24, "predicted_wind_speed_10m": 2.22, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 17.34, "predicted_wind_speed_10m": 1.42, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 17.62, "predicted_wind_speed_10m": 1.14, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 18.07, "predicted_wind_speed_10m": 1.42, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 18.65, "predicted_wind_speed_10m": 2.23, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 19.33, "predicted_wind_speed_10m": 3.51, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 20.05, "predicted_wind_speed_10m": 5.19, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 20.78, "predicted_wind_speed_10m": 7.14, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 21.46, "predicted_wind_speed_10m": 9.24, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 22.04, "predicted_wind_speed_10m": 11.34, "method": "sma", "location": "Sydney"}
-{"time": "2026-12-02T12:00:00", "predicted_temperature_2m": 28.27, "predicted_wind_speed_10m": 11.68, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-02T13:00:00", "predicted_temperature_2m": 28.23, "predicted_wind_speed_10m": 13.47, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-02T14:00:00", "predicted_temperature_2m": 28.05, "predicted_wind_speed_10m": 14.85, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-02T15:00:00", "predicted_temperature_2m": 27.73, "predicted_wind_speed_10m": 15.74, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-02T16:00:00", "predicted_temperature_2m": 27.25, "predicted_wind_speed_10m": 16.08, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-02T17:00:00", "predicted_temperature_2m": 26.63, "predicted_wind_speed_10m": 15.86, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-02T18:00:00", "predicted_temperature_2m": 25.91, "predicted_wind_speed_10m": 15.1, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-02T19:00:00", "predicted_temperature_2m": 25.11, "predicted_wind_speed_10m": 13.86, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-02T20:00:00", "predicted_temperature_2m": 24.27, "predicted_wind_speed_10m": 12.22, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-02T21:00:00", "predicted_temperature_2m": 23.46, "predicted_wind_speed_10m": 10.29, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-02T22:00:00", "predicted_temperature_2m": 22.7, "predicted_wind_speed_10m": 8.22, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-02T23:00:00", "predicted_temperature_2m": 22.06, "predicted_wind_speed_10m": 6.15, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T00:00:00", "predicted_temperature_2m": 21.56, "predicted_wind_speed_10m": 4.21, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T01:00:00", "predicted_temperature_2m": 21.23, "predicted_wind_speed_10m": 2.55, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T02:00:00", "predicted_temperature_2m": 21.09, "predicted_wind_speed_10m": 1.28, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T03:00:00", "predicted_temperature_2m": 21.16, "predicted_wind_speed_10m": 0.48, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T04:00:00", "predicted_temperature_2m": 21.41, "predicted_wind_speed_10m": 0.21, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T05:00:00", "predicted_temperature_2m": 21.83, "predicted_wind_speed_10m": 0.5, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 22.4, "predicted_wind_speed_10m": 1.31, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 23.06, "predicted_wind_speed_10m": 2.6, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 23.77, "predicted_wind_speed_10m": 4.29, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 24.49, "predicted_wind_speed_10m": 6.24, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 25.16, "predicted_wind_speed_10m": 8.34, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 25.73, "predicted_wind_speed_10m": 10.44, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 26.17, "predicted_wind_speed_10m": 12.4, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 26.45, "predicted_wind_speed_10m": 14.08, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 26.54, "predicted_wind_speed_10m": 15.37, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 26.44, "predicted_wind_speed_10m": 16.18, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 26.15, "predicted_wind_speed_10m": 16.46, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 25.7, "predicted_wind_speed_10m": 16.18, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 25.11, "predicted_wind_speed_10m": 15.37, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 24.43, "predicted_wind_speed_10m": 14.09, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 23.7, "predicted_wind_speed_10m": 12.41, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 22.97, "predicted_wind_speed_10m": 10.46, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 22.29, "predicted_wind_speed_10m": 8.36, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 21.71, "predicted_wind_speed_10m": 6.27, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 21.26, "predicted_wind_speed_10m": 4.31, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 20.97, "predicted_wind_speed_10m": 2.64, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 20.88, "predicted_wind_speed_10m": 1.35, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 20.97, "predicted_wind_speed_10m": 0.54, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 21.25, "predicted_wind_speed_10m": 0.26, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 21.7, "predicted_wind_speed_10m": 0.54, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 22.28, "predicted_wind_speed_10m": 1.35, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 22.96, "predicted_wind_speed_10m": 2.64, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 23.69, "predicted_wind_speed_10m": 4.31, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 24.42, "predicted_wind_speed_10m": 6.27, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 25.1, "predicted_wind_speed_10m": 8.36, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 25.68, "predicted_wind_speed_10m": 10.46, "method": "ema", "location": "Sydney"}
-{"time": "2026-12-02T03:00:00", "predicted_temperature_2m": 6.53, "predicted_wind_speed_10m": 21.26, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T04:00:00", "predicted_temperature_2m": 6.62, "predicted_wind_speed_10m": 21.93, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T05:00:00", "predicted_temperature_2m": 6.86, "predicted_wind_speed_10m": 23.27, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T06:00:00", "predicted_temperature_2m": 7.21, "predicted_wind_speed_10m": 25.27, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T07:00:00", "predicted_temperature_2m": 7.65, "predicted_wind_speed_10m": 27.86, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T08:00:00", "predicted_temperature_2m": 8.14, "predicted_wind_speed_10m": 30.94, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T09:00:00", "predicted_temperature_2m": 8.65, "predicted_wind_speed_10m": 34.34, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T10:00:00", "predicted_temperature_2m": 9.13, "predicted_wind_speed_10m": 37.9, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T11:00:00", "predicted_temperature_2m": 9.57, "predicted_wind_speed_10m": 41.41, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T12:00:00", "predicted_temperature_2m": 9.92, "predicted_wind_speed_10m": 44.67, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T13:00:00", "predicted_temperature_2m": 10.16, "predicted_wind_speed_10m": 47.52, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T14:00:00", "predicted_temperature_2m": 10.29, "predicted_wind_speed_10m": 49.77, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T15:00:00", "predicted_temperature_2m": 10.29, "predicted_wind_speed_10m": 51.32, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T16:00:00", "predicted_temperature_2m": 10.17, "predicted_wind_speed_10m": 52.09, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T17:00:00", "predicted_temperature_2m": 9.94, "predicted_wind_speed_10m": 52.06, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T18:00:00", "predicted_temperature_2m": 9.62, "predicted_wind_speed_10m": 51.25, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T19:00:00", "predicted_temperature_2m": 9.24, "predicted_wind_speed_10m": 49.74, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T20:00:00", "predicted_temperature_2m": 8.83, "predicted_wind_speed_10m": 47.67, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T21:00:00", "predicted_temperature_2m": 8.42, "predicted_wind_speed_10m": 45.2, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T22:00:00", "predicted_temperature_2m": 8.04, "predicted_wind_speed_10m": 42.52, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T23:00:00", "predicted_temperature_2m": 7.74, "predicted_wind_speed_10m": 39.83, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T00:00:00", "predicted_temperature_2m": 7.52, "predicted_wind_speed_10m": 37.33, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T01:00:00", "predicted_temperature_2m": 7.42, "predicted_wind_speed_10m": 35.23, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T02:00:00", "predicted_temperature_2m": 7.45, "predicted_wind_speed_10m": 33.68, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T03:00:00", "predicted_temperature_2m": 7.61, "predicted_wind_speed_10m": 32.8, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T04:00:00", "predicted_temperature_2m": 7.9, "predicted_wind_speed_10m": 32.69, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T05:00:00", "predicted_temperature_2m": 8.3, "predicted_wind_speed_10m": 33.36, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 8.79, "predicted_wind_speed_10m": 34.79, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 9.35, "predicted_wind_speed_10m": 36.89, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 9.94, "predicted_wind_speed_10m": 39.55, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 10.54, "predicted_wind_speed_10m": 42.61, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 11.1, "predicted_wind_speed_10m": 45.87, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 11.59, "predicted_wind_speed_10m": 49.12, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 11.99, "predicted_wind_speed_10m": 52.17, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 12.28, "predicted_wind_speed_10m": 54.83, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 12.45, "predicted_wind_speed_10m": 56.93, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 12.48, "predicted_wind_speed_10m": 58.35, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 12.39, "predicted_wind_speed_10m": 59.01, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 12.18, "predicted_wind_speed_10m": 58.88, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 11.88, "predicted_wind_speed_10m": 57.99, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 11.52, "predicted_wind_speed_10m": 56.42, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 11.12, "predicted_wind_speed_10m": 54.29, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 10.72, "predicted_wind_speed_10m": 51.76, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 10.36, "predicted_wind_speed_10m": 49.04, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 10.06, "predicted_wind_speed_10m": 46.31, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 9.86, "predicted_wind_speed_10m": 43.79, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 9.76, "predicted_wind_speed_10m": 41.66, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 9.8, "predicted_wind_speed_10m": 40.08, "method": "linear", "location": "Helsinki"}
-{"time": "2026-12-02T03:00:00", "predicted_temperature_2m": 6.31, "predicted_wind_speed_10m": 20.39, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T04:00:00", "predicted_temperature_2m": 6.2, "predicted_wind_speed_10m": 20.29, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T05:00:00", "predicted_temperature_2m": 6.25, "predicted_wind_speed_10m": 20.94, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T06:00:00", "predicted_temperature_2m": 6.44, "predicted_wind_speed_10m": 22.3, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T07:00:00", "predicted_temperature_2m": 6.71, "predicted_wind_speed_10m": 24.32, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T08:00:00", "predicted_temperature_2m": 7.05, "predicted_wind_speed_10m": 26.86, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T09:00:00", "predicted_temperature_2m": 7.42, "predicted_wind_speed_10m": 29.78, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T10:00:00", "predicted_temperature_2m": 7.77, "predicted_wind_speed_10m": 32.88, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T11:00:00", "predicted_temperature_2m": 8.07, "predicted_wind_speed_10m": 35.96, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T12:00:00", "predicted_temperature_2m": 8.29, "predicted_wind_speed_10m": 38.83, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T13:00:00", "predicted_temperature_2m": 8.41, "predicted_wind_speed_10m": 41.29, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T14:00:00", "predicted_temperature_2m": 8.42, "predicted_wind_speed_10m": 43.18, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T15:00:00", "predicted_temperature_2m": 8.3, "predicted_wind_speed_10m": 44.39, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T16:00:00", "predicted_temperature_2m": 8.07, "predicted_wind_speed_10m": 44.82, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T17:00:00", "predicted_temperature_2m": 7.73, "predicted_wind_speed_10m": 44.46, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T18:00:00", "predicted_temperature_2m": 7.3, "predicted_wind_speed_10m": 43.34, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T19:00:00", "predicted_temperature_2m": 6.81, "predicted_wind_speed_10m": 41.53, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T20:00:00", "predicted_temperature_2m": 6.29, "predicted_wind_speed_10m": 39.16, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T21:00:00", "predicted_temperature_2m": 5.78, "predicted_wind_speed_10m": 36.39, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T22:00:00", "predicted_temperature_2m": 5.3, "predicted_wind_speed_10m": 33.42, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T23:00:00", "predicted_temperature_2m": 4.89, "predicted_wind_speed_10m": 30.44, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T00:00:00", "predicted_temperature_2m": 4.57, "predicted_wind_speed_10m": 27.67, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T01:00:00", "predicted_temperature_2m": 4.37, "predicted_wind_speed_10m": 25.29, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T02:00:00", "predicted_temperature_2m": 4.3, "predicted_wind_speed_10m": 23.46, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T03:00:00", "predicted_temperature_2m": 4.36, "predicted_wind_speed_10m": 22.31, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T04:00:00", "predicted_temperature_2m": 4.54, "predicted_wind_speed_10m": 21.92, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T05:00:00", "predicted_temperature_2m": 4.84, "predicted_wind_speed_10m": 22.32, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 5.23, "predicted_wind_speed_10m": 23.48, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 5.69, "predicted_wind_speed_10m": 25.32, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 6.18, "predicted_wind_speed_10m": 27.72, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 6.68, "predicted_wind_speed_10m": 30.5, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 7.14, "predicted_wind_speed_10m": 33.5, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 7.53, "predicted_wind_speed_10m": 36.49, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 7.84, "predicted_wind_speed_10m": 39.27, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 8.03, "predicted_wind_speed_10m": 41.67, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 8.09, "predicted_wind_speed_10m": 43.5, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 8.02, "predicted_wind_speed_10m": 44.66, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 7.83, "predicted_wind_speed_10m": 45.05, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 7.53, "predicted_wind_speed_10m": 44.66, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 7.13, "predicted_wind_speed_10m": 43.51, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 6.67, "predicted_wind_speed_10m": 41.67, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 6.17, "predicted_wind_speed_10m": 39.28, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 5.67, "predicted_wind_speed_10m": 36.5, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 5.21, "predicted_wind_speed_10m": 33.51, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 4.81, "predicted_wind_speed_10m": 30.52, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 4.51, "predicted_wind_speed_10m": 27.73, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 4.32, "predicted_wind_speed_10m": 25.34, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 4.25, "predicted_wind_speed_10m": 23.5, "method": "sma", "location": "Helsinki"}
-{"time": "2026-12-02T03:00:00", "predicted_temperature_2m": 6.37, "predicted_wind_speed_10m": 19.32, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T04:00:00", "predicted_temperature_2m": 6.3, "predicted_wind_speed_10m": 18.31, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T05:00:00", "predicted_temperature_2m": 6.39, "predicted_wind_speed_10m": 18.18, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T06:00:00", "predicted_temperature_2m": 6.61, "predicted_wind_speed_10m": 18.88, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T07:00:00", "predicted_temperature_2m": 6.91, "predicted_wind_speed_10m": 20.34, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T08:00:00", "predicted_temperature_2m": 7.28, "predicted_wind_speed_10m": 22.41, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T09:00:00", "predicted_temperature_2m": 7.66, "predicted_wind_speed_10m": 24.92, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T10:00:00", "predicted_temperature_2m": 8.03, "predicted_wind_speed_10m": 27.67, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T11:00:00", "predicted_temperature_2m": 8.34, "predicted_wind_speed_10m": 30.47, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T12:00:00", "predicted_temperature_2m": 8.58, "predicted_wind_speed_10m": 33.08, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T13:00:00", "predicted_temperature_2m": 8.71, "predicted_wind_speed_10m": 35.33, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T14:00:00", "predicted_temperature_2m": 8.73, "predicted_wind_speed_10m": 37.05, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T15:00:00", "predicted_temperature_2m": 8.62, "predicted_wind_speed_10m": 38.1, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T16:00:00", "predicted_temperature_2m": 8.39, "predicted_wind_speed_10m": 38.4, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T17:00:00", "predicted_temperature_2m": 8.06, "predicted_wind_speed_10m": 37.93, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T18:00:00", "predicted_temperature_2m": 7.63, "predicted_wind_speed_10m": 36.72, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T19:00:00", "predicted_temperature_2m": 7.15, "predicted_wind_speed_10m": 34.83, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T20:00:00", "predicted_temperature_2m": 6.63, "predicted_wind_speed_10m": 32.39, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T21:00:00", "predicted_temperature_2m": 6.12, "predicted_wind_speed_10m": 29.56, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T22:00:00", "predicted_temperature_2m": 5.65, "predicted_wind_speed_10m": 26.54, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-02T23:00:00", "predicted_temperature_2m": 5.24, "predicted_wind_speed_10m": 23.52, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T00:00:00", "predicted_temperature_2m": 4.92, "predicted_wind_speed_10m": 20.71, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T01:00:00", "predicted_temperature_2m": 4.72, "predicted_wind_speed_10m": 18.3, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T02:00:00", "predicted_temperature_2m": 4.65, "predicted_wind_speed_10m": 16.45, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T03:00:00", "predicted_temperature_2m": 4.71, "predicted_wind_speed_10m": 15.28, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T04:00:00", "predicted_temperature_2m": 4.9, "predicted_wind_speed_10m": 14.87, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T05:00:00", "predicted_temperature_2m": 5.2, "predicted_wind_speed_10m": 15.26, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 5.59, "predicted_wind_speed_10m": 16.4, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 6.05, "predicted_wind_speed_10m": 18.23, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 6.54, "predicted_wind_speed_10m": 20.62, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 7.04, "predicted_wind_speed_10m": 23.4, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 7.5, "predicted_wind_speed_10m": 26.38, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 7.89, "predicted_wind_speed_10m": 29.37, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 8.2, "predicted_wind_speed_10m": 32.15, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 8.39, "predicted_wind_speed_10m": 34.54, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 8.45, "predicted_wind_speed_10m": 36.37, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 8.38, "predicted_wind_speed_10m": 37.52, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 8.19, "predicted_wind_speed_10m": 37.91, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 7.89, "predicted_wind_speed_10m": 37.52, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 7.49, "predicted_wind_speed_10m": 36.36, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 7.03, "predicted_wind_speed_10m": 34.53, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 6.53, "predicted_wind_speed_10m": 32.13, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 6.03, "predicted_wind_speed_10m": 29.35, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 5.57, "predicted_wind_speed_10m": 26.36, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 5.17, "predicted_wind_speed_10m": 23.37, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 4.87, "predicted_wind_speed_10m": 20.58, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 4.68, "predicted_wind_speed_10m": 18.19, "method": "ema", "location": "Helsinki"}
-{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 4.61, "predicted_wind_speed_10m": 16.35, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 6.0, "predicted_wind_speed_10m": 7.28, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 6.39, "predicted_wind_speed_10m": 7.56, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 6.83, "predicted_wind_speed_10m": 7.98, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 7.26, "predicted_wind_speed_10m": 8.49, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 7.64, "predicted_wind_speed_10m": 9.03, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 7.94, "predicted_wind_speed_10m": 9.55, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 8.12, "predicted_wind_speed_10m": 9.99, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 8.16, "predicted_wind_speed_10m": 10.3, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 8.05, "predicted_wind_speed_10m": 10.46, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 7.8, "predicted_wind_speed_10m": 10.43, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 7.42, "predicted_wind_speed_10m": 10.21, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 6.94, "predicted_wind_speed_10m": 9.8, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 6.38, "predicted_wind_speed_10m": 9.23, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 5.79, "predicted_wind_speed_10m": 8.52, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 5.2, "predicted_wind_speed_10m": 7.71, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 4.66, "predicted_wind_speed_10m": 6.86, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 4.21, "predicted_wind_speed_10m": 6.01, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 3.88, "predicted_wind_speed_10m": 5.22, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 3.69, "predicted_wind_speed_10m": 4.54, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 3.67, "predicted_wind_speed_10m": 4.0, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 3.81, "predicted_wind_speed_10m": 3.64, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 4.1, "predicted_wind_speed_10m": 3.47, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 4.55, "predicted_wind_speed_10m": 3.51, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 5.11, "predicted_wind_speed_10m": 3.75, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 5.75, "predicted_wind_speed_10m": 4.17, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 6.44, "predicted_wind_speed_10m": 4.73, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 7.13, "predicted_wind_speed_10m": 5.4, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 7.77, "predicted_wind_speed_10m": 6.11, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 8.34, "predicted_wind_speed_10m": 6.83, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 8.79, "predicted_wind_speed_10m": 7.5, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 9.09, "predicted_wind_speed_10m": 8.06, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 9.25, "predicted_wind_speed_10m": 8.49, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 9.23, "predicted_wind_speed_10m": 8.73, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 9.06, "predicted_wind_speed_10m": 8.78, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 8.75, "predicted_wind_speed_10m": 8.63, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 8.32, "predicted_wind_speed_10m": 8.28, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 7.82, "predicted_wind_speed_10m": 7.75, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 7.27, "predicted_wind_speed_10m": 7.09, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 6.72, "predicted_wind_speed_10m": 6.32, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 6.21, "predicted_wind_speed_10m": 5.49, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 5.78, "predicted_wind_speed_10m": 4.67, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 5.47, "predicted_wind_speed_10m": 3.9, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 5.3, "predicted_wind_speed_10m": 3.23, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 5.29, "predicted_wind_speed_10m": 2.71, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 5.44, "predicted_wind_speed_10m": 2.36, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 5.76, "predicted_wind_speed_10m": 2.21, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 6.21, "predicted_wind_speed_10m": 2.26, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-05T06:00:00", "predicted_temperature_2m": 6.78, "predicted_wind_speed_10m": 2.5, "method": "linear", "location": "Berlin"}
+{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 5.97, "predicted_wind_speed_10m": 7.38, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 6.33, "predicted_wind_speed_10m": 7.75, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 6.72, "predicted_wind_speed_10m": 8.26, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 7.11, "predicted_wind_speed_10m": 8.86, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 7.45, "predicted_wind_speed_10m": 9.48, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 7.69, "predicted_wind_speed_10m": 10.07, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 7.81, "predicted_wind_speed_10m": 10.57, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 7.8, "predicted_wind_speed_10m": 10.95, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 7.63, "predicted_wind_speed_10m": 11.17, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 7.32, "predicted_wind_speed_10m": 11.21, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 6.88, "predicted_wind_speed_10m": 11.05, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 6.33, "predicted_wind_speed_10m": 10.7, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 5.7, "predicted_wind_speed_10m": 10.19, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 5.05, "predicted_wind_speed_10m": 9.53, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 4.39, "predicted_wind_speed_10m": 8.78, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 3.79, "predicted_wind_speed_10m": 7.99, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 3.27, "predicted_wind_speed_10m": 7.19, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 2.87, "predicted_wind_speed_10m": 6.45, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 2.61, "predicted_wind_speed_10m": 5.82, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 2.51, "predicted_wind_speed_10m": 5.33, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 2.58, "predicted_wind_speed_10m": 5.02, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 2.81, "predicted_wind_speed_10m": 4.91, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 3.19, "predicted_wind_speed_10m": 5.01, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 3.68, "predicted_wind_speed_10m": 5.3, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 4.25, "predicted_wind_speed_10m": 5.77, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 4.86, "predicted_wind_speed_10m": 6.38, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 5.48, "predicted_wind_speed_10m": 7.09, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 6.06, "predicted_wind_speed_10m": 7.86, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 6.55, "predicted_wind_speed_10m": 8.63, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 6.93, "predicted_wind_speed_10m": 9.35, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 7.16, "predicted_wind_speed_10m": 9.96, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 7.24, "predicted_wind_speed_10m": 10.44, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 7.16, "predicted_wind_speed_10m": 10.73, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 6.92, "predicted_wind_speed_10m": 10.83, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 6.54, "predicted_wind_speed_10m": 10.73, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 6.04, "predicted_wind_speed_10m": 10.43, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 5.46, "predicted_wind_speed_10m": 9.96, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 4.84, "predicted_wind_speed_10m": 9.34, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 4.22, "predicted_wind_speed_10m": 8.62, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 3.64, "predicted_wind_speed_10m": 7.84, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 3.14, "predicted_wind_speed_10m": 7.07, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 2.76, "predicted_wind_speed_10m": 6.35, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 2.52, "predicted_wind_speed_10m": 5.73, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 2.43, "predicted_wind_speed_10m": 5.26, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 2.52, "predicted_wind_speed_10m": 4.96, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 2.76, "predicted_wind_speed_10m": 4.86, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 3.14, "predicted_wind_speed_10m": 4.96, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-05T06:00:00", "predicted_temperature_2m": 3.63, "predicted_wind_speed_10m": 5.26, "method": "sma", "location": "Berlin"}
+{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 6.03, "predicted_wind_speed_10m": 7.25, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 6.44, "predicted_wind_speed_10m": 7.51, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 6.88, "predicted_wind_speed_10m": 7.93, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 7.31, "predicted_wind_speed_10m": 8.44, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 7.68, "predicted_wind_speed_10m": 9.0, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 7.95, "predicted_wind_speed_10m": 9.53, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 8.09, "predicted_wind_speed_10m": 9.99, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 8.1, "predicted_wind_speed_10m": 10.33, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 7.95, "predicted_wind_speed_10m": 10.51, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 7.65, "predicted_wind_speed_10m": 10.52, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 7.22, "predicted_wind_speed_10m": 10.33, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 6.68, "predicted_wind_speed_10m": 9.96, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 6.07, "predicted_wind_speed_10m": 9.43, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 5.42, "predicted_wind_speed_10m": 8.76, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 4.77, "predicted_wind_speed_10m": 8.0, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 4.17, "predicted_wind_speed_10m": 7.19, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 3.65, "predicted_wind_speed_10m": 6.39, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 3.26, "predicted_wind_speed_10m": 5.64, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 3.0, "predicted_wind_speed_10m": 5.0, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 2.91, "predicted_wind_speed_10m": 4.51, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 2.98, "predicted_wind_speed_10m": 4.19, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 3.21, "predicted_wind_speed_10m": 4.08, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 3.59, "predicted_wind_speed_10m": 4.17, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 4.08, "predicted_wind_speed_10m": 4.45, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 4.65, "predicted_wind_speed_10m": 4.92, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 5.27, "predicted_wind_speed_10m": 5.53, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 5.89, "predicted_wind_speed_10m": 6.24, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 6.46, "predicted_wind_speed_10m": 7.01, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 6.96, "predicted_wind_speed_10m": 7.78, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 7.34, "predicted_wind_speed_10m": 8.49, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 7.57, "predicted_wind_speed_10m": 9.11, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 7.65, "predicted_wind_speed_10m": 9.58, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 7.57, "predicted_wind_speed_10m": 9.88, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 7.33, "predicted_wind_speed_10m": 9.98, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 6.95, "predicted_wind_speed_10m": 9.87, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 6.45, "predicted_wind_speed_10m": 9.57, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 5.87, "predicted_wind_speed_10m": 9.1, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 5.25, "predicted_wind_speed_10m": 8.48, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 4.63, "predicted_wind_speed_10m": 7.76, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 4.05, "predicted_wind_speed_10m": 6.98, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 3.55, "predicted_wind_speed_10m": 6.21, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 3.17, "predicted_wind_speed_10m": 5.49, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 2.93, "predicted_wind_speed_10m": 4.87, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 2.85, "predicted_wind_speed_10m": 4.4, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 2.93, "predicted_wind_speed_10m": 4.1, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 3.17, "predicted_wind_speed_10m": 4.0, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 3.55, "predicted_wind_speed_10m": 4.1, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-05T06:00:00", "predicted_temperature_2m": 4.05, "predicted_wind_speed_10m": 4.4, "method": "ema", "location": "Berlin"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 18.12, "predicted_wind_speed_10m": 9.42, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 17.85, "predicted_wind_speed_10m": 8.96, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 17.23, "predicted_wind_speed_10m": 8.38, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 16.33, "predicted_wind_speed_10m": 7.69, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 15.22, "predicted_wind_speed_10m": 6.89, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 14.0, "predicted_wind_speed_10m": 6.01, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 12.77, "predicted_wind_speed_10m": 5.07, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 11.61, "predicted_wind_speed_10m": 4.12, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 10.63, "predicted_wind_speed_10m": 3.2, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 9.9, "predicted_wind_speed_10m": 2.36, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 9.48, "predicted_wind_speed_10m": 1.64, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 9.41, "predicted_wind_speed_10m": 1.07, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 9.7, "predicted_wind_speed_10m": 0.68, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 10.34, "predicted_wind_speed_10m": 0.49, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 11.29, "predicted_wind_speed_10m": 0.51, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 12.51, "predicted_wind_speed_10m": 0.72, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 13.9, "predicted_wind_speed_10m": 1.1, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 15.38, "predicted_wind_speed_10m": 1.63, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 16.87, "predicted_wind_speed_10m": 2.26, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 18.26, "predicted_wind_speed_10m": 2.94, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 19.46, "predicted_wind_speed_10m": 3.63, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 20.4, "predicted_wind_speed_10m": 4.28, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 21.02, "predicted_wind_speed_10m": 4.83, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 21.28, "predicted_wind_speed_10m": 5.25, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 21.17, "predicted_wind_speed_10m": 5.5, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 20.71, "predicted_wind_speed_10m": 5.57, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 19.93, "predicted_wind_speed_10m": 5.45, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 18.89, "predicted_wind_speed_10m": 5.15, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 17.66, "predicted_wind_speed_10m": 4.68, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 16.34, "predicted_wind_speed_10m": 4.07, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 15.02, "predicted_wind_speed_10m": 3.38, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 13.79, "predicted_wind_speed_10m": 2.63, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 12.75, "predicted_wind_speed_10m": 1.88, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 11.96, "predicted_wind_speed_10m": 1.18, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 11.5, "predicted_wind_speed_10m": 0.58, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 11.39, "predicted_wind_speed_10m": 0.12, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 11.65, "predicted_wind_speed_10m": 0, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 12.26, "predicted_wind_speed_10m": 0, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 13.19, "predicted_wind_speed_10m": 0, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T06:00:00", "predicted_temperature_2m": 14.39, "predicted_wind_speed_10m": 0.06, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T07:00:00", "predicted_temperature_2m": 15.76, "predicted_wind_speed_10m": 0.49, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T08:00:00", "predicted_temperature_2m": 17.24, "predicted_wind_speed_10m": 1.06, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T09:00:00", "predicted_temperature_2m": 18.71, "predicted_wind_speed_10m": 1.72, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T10:00:00", "predicted_temperature_2m": 20.08, "predicted_wind_speed_10m": 2.43, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T11:00:00", "predicted_temperature_2m": 21.28, "predicted_wind_speed_10m": 3.15, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T12:00:00", "predicted_temperature_2m": 22.21, "predicted_wind_speed_10m": 3.81, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T13:00:00", "predicted_temperature_2m": 22.82, "predicted_wind_speed_10m": 4.38, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-05T14:00:00", "predicted_temperature_2m": 23.08, "predicted_wind_speed_10m": 4.81, "method": "linear", "location": "Tokyo"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 17.74, "predicted_wind_speed_10m": 9.5, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 17.13, "predicted_wind_speed_10m": 9.1, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 16.22, "predicted_wind_speed_10m": 8.59, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 15.05, "predicted_wind_speed_10m": 7.95, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 13.71, "predicted_wind_speed_10m": 7.2, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 12.28, "predicted_wind_speed_10m": 6.36, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 10.85, "predicted_wind_speed_10m": 5.46, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 9.52, "predicted_wind_speed_10m": 4.55, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 8.38, "predicted_wind_speed_10m": 3.66, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 7.51, "predicted_wind_speed_10m": 2.85, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 6.95, "predicted_wind_speed_10m": 2.15, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 6.76, "predicted_wind_speed_10m": 1.6, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 6.93, "predicted_wind_speed_10m": 1.24, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 7.46, "predicted_wind_speed_10m": 1.07, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 8.31, "predicted_wind_speed_10m": 1.11, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 9.42, "predicted_wind_speed_10m": 1.34, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 10.72, "predicted_wind_speed_10m": 1.74, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 12.11, "predicted_wind_speed_10m": 2.29, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 13.5, "predicted_wind_speed_10m": 2.94, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 14.8, "predicted_wind_speed_10m": 3.64, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 15.92, "predicted_wind_speed_10m": 4.35, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 16.77, "predicted_wind_speed_10m": 5.01, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 17.31, "predicted_wind_speed_10m": 5.58, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 17.49, "predicted_wind_speed_10m": 6.01, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 17.31, "predicted_wind_speed_10m": 6.28, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 16.77, "predicted_wind_speed_10m": 6.36, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 15.91, "predicted_wind_speed_10m": 6.26, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 14.79, "predicted_wind_speed_10m": 5.97, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 13.49, "predicted_wind_speed_10m": 5.52, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 12.09, "predicted_wind_speed_10m": 4.93, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 10.69, "predicted_wind_speed_10m": 4.25, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 9.39, "predicted_wind_speed_10m": 3.51, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 8.27, "predicted_wind_speed_10m": 2.78, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 7.41, "predicted_wind_speed_10m": 2.1, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 6.87, "predicted_wind_speed_10m": 1.51, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 6.68, "predicted_wind_speed_10m": 1.06, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 6.87, "predicted_wind_speed_10m": 0.78, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 7.41, "predicted_wind_speed_10m": 0.68, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 8.27, "predicted_wind_speed_10m": 0.78, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T06:00:00", "predicted_temperature_2m": 9.38, "predicted_wind_speed_10m": 1.06, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T07:00:00", "predicted_temperature_2m": 10.69, "predicted_wind_speed_10m": 1.5, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T08:00:00", "predicted_temperature_2m": 12.08, "predicted_wind_speed_10m": 2.09, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T09:00:00", "predicted_temperature_2m": 13.48, "predicted_wind_speed_10m": 2.77, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T10:00:00", "predicted_temperature_2m": 14.78, "predicted_wind_speed_10m": 3.49, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T11:00:00", "predicted_temperature_2m": 15.9, "predicted_wind_speed_10m": 4.22, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T12:00:00", "predicted_temperature_2m": 16.76, "predicted_wind_speed_10m": 4.9, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T13:00:00", "predicted_temperature_2m": 17.3, "predicted_wind_speed_10m": 5.49, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-05T14:00:00", "predicted_temperature_2m": 17.48, "predicted_wind_speed_10m": 5.93, "method": "sma", "location": "Tokyo"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 18.24, "predicted_wind_speed_10m": 9.86, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 18.07, "predicted_wind_speed_10m": 9.76, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 17.52, "predicted_wind_speed_10m": 9.5, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 16.67, "predicted_wind_speed_10m": 9.08, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 15.59, "predicted_wind_speed_10m": 8.52, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 14.38, "predicted_wind_speed_10m": 7.83, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 13.14, "predicted_wind_speed_10m": 7.07, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 11.98, "predicted_wind_speed_10m": 6.27, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 10.98, "predicted_wind_speed_10m": 5.48, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 10.22, "predicted_wind_speed_10m": 4.74, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 9.76, "predicted_wind_speed_10m": 4.12, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 9.65, "predicted_wind_speed_10m": 3.63, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 9.9, "predicted_wind_speed_10m": 3.32, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 10.49, "predicted_wind_speed_10m": 3.19, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 11.39, "predicted_wind_speed_10m": 3.27, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 12.55, "predicted_wind_speed_10m": 3.53, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 13.88, "predicted_wind_speed_10m": 3.96, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 15.31, "predicted_wind_speed_10m": 4.53, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 16.73, "predicted_wind_speed_10m": 5.2, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 18.05, "predicted_wind_speed_10m": 5.91, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 19.18, "predicted_wind_speed_10m": 6.63, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 20.06, "predicted_wind_speed_10m": 7.31, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 20.61, "predicted_wind_speed_10m": 7.88, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 20.8, "predicted_wind_speed_10m": 8.33, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 20.63, "predicted_wind_speed_10m": 8.6, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 20.09, "predicted_wind_speed_10m": 8.69, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 19.24, "predicted_wind_speed_10m": 8.6, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 18.13, "predicted_wind_speed_10m": 8.31, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 16.83, "predicted_wind_speed_10m": 7.86, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 15.44, "predicted_wind_speed_10m": 7.28, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 14.04, "predicted_wind_speed_10m": 6.6, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 12.74, "predicted_wind_speed_10m": 5.86, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 11.63, "predicted_wind_speed_10m": 5.13, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 10.77, "predicted_wind_speed_10m": 4.45, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 10.23, "predicted_wind_speed_10m": 3.87, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 10.05, "predicted_wind_speed_10m": 3.42, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 10.24, "predicted_wind_speed_10m": 3.14, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 10.78, "predicted_wind_speed_10m": 3.04, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 11.64, "predicted_wind_speed_10m": 3.14, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T06:00:00", "predicted_temperature_2m": 12.75, "predicted_wind_speed_10m": 3.42, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T07:00:00", "predicted_temperature_2m": 14.06, "predicted_wind_speed_10m": 3.87, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T08:00:00", "predicted_temperature_2m": 15.46, "predicted_wind_speed_10m": 4.45, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T09:00:00", "predicted_temperature_2m": 16.85, "predicted_wind_speed_10m": 5.13, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T10:00:00", "predicted_temperature_2m": 18.16, "predicted_wind_speed_10m": 5.86, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T11:00:00", "predicted_temperature_2m": 19.28, "predicted_wind_speed_10m": 6.59, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T12:00:00", "predicted_temperature_2m": 20.13, "predicted_wind_speed_10m": 7.27, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T13:00:00", "predicted_temperature_2m": 20.67, "predicted_wind_speed_10m": 7.85, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-05T14:00:00", "predicted_temperature_2m": 20.86, "predicted_wind_speed_10m": 8.3, "method": "ema", "location": "Tokyo"}
+{"time": "2026-12-03T01:00:00", "predicted_temperature_2m": 3.06, "predicted_wind_speed_10m": 3.68, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T02:00:00", "predicted_temperature_2m": 2.55, "predicted_wind_speed_10m": 2.16, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T03:00:00", "predicted_temperature_2m": 2.35, "predicted_wind_speed_10m": 1.12, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T04:00:00", "predicted_temperature_2m": 2.46, "predicted_wind_speed_10m": 0.6, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T05:00:00", "predicted_temperature_2m": 2.85, "predicted_wind_speed_10m": 0.61, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 3.45, "predicted_wind_speed_10m": 1.13, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 4.22, "predicted_wind_speed_10m": 2.1, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 5.07, "predicted_wind_speed_10m": 3.45, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 5.95, "predicted_wind_speed_10m": 5.06, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 6.77, "predicted_wind_speed_10m": 6.82, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 7.47, "predicted_wind_speed_10m": 8.59, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 7.98, "predicted_wind_speed_10m": 10.24, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 8.27, "predicted_wind_speed_10m": 11.64, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 8.3, "predicted_wind_speed_10m": 12.7, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 8.06, "predicted_wind_speed_10m": 13.32, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 7.57, "predicted_wind_speed_10m": 13.47, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 6.84, "predicted_wind_speed_10m": 13.12, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 5.93, "predicted_wind_speed_10m": 12.29, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 4.88, "predicted_wind_speed_10m": 11.03, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 3.76, "predicted_wind_speed_10m": 9.41, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 2.64, "predicted_wind_speed_10m": 7.55, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 1.6, "predicted_wind_speed_10m": 5.55, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 0.7, "predicted_wind_speed_10m": 3.56, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": -0.01, "predicted_wind_speed_10m": 1.7, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": -0.48, "predicted_wind_speed_10m": 0.09, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": -0.69, "predicted_wind_speed_10m": 0, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": -0.62, "predicted_wind_speed_10m": 0, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": -0.28, "predicted_wind_speed_10m": 0, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 0.29, "predicted_wind_speed_10m": 0, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 1.06, "predicted_wind_speed_10m": 0, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 1.97, "predicted_wind_speed_10m": 0, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 2.94, "predicted_wind_speed_10m": 1.06, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 3.92, "predicted_wind_speed_10m": 2.76, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 4.82, "predicted_wind_speed_10m": 4.59, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 5.59, "predicted_wind_speed_10m": 6.42, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 6.17, "predicted_wind_speed_10m": 8.12, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 6.51, "predicted_wind_speed_10m": 9.57, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 6.58, "predicted_wind_speed_10m": 10.67, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 6.38, "predicted_wind_speed_10m": 11.32, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 5.92, "predicted_wind_speed_10m": 11.5, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 5.22, "predicted_wind_speed_10m": 11.17, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 4.33, "predicted_wind_speed_10m": 10.36, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 3.3, "predicted_wind_speed_10m": 9.11, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 2.2, "predicted_wind_speed_10m": 7.51, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 1.09, "predicted_wind_speed_10m": 5.66, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 0.06, "predicted_wind_speed_10m": 3.68, "method": "linear", "location": "New York"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": -0.83, "predicted_wind_speed_10m": 1.69, "method": "linear", "location": "New York"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": -1.53, "predicted_wind_speed_10m": 0, "method": "linear", "location": "New York"}
+{"time": "2026-12-03T01:00:00", "predicted_temperature_2m": 3.39, "predicted_wind_speed_10m": 3.66, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T02:00:00", "predicted_temperature_2m": 3.16, "predicted_wind_speed_10m": 2.14, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T03:00:00", "predicted_temperature_2m": 3.21, "predicted_wind_speed_10m": 1.1, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T04:00:00", "predicted_temperature_2m": 3.55, "predicted_wind_speed_10m": 0.6, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T05:00:00", "predicted_temperature_2m": 4.13, "predicted_wind_speed_10m": 0.63, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 4.91, "predicted_wind_speed_10m": 1.19, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 5.84, "predicted_wind_speed_10m": 2.2, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 6.84, "predicted_wind_speed_10m": 3.59, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 7.85, "predicted_wind_speed_10m": 5.26, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 8.8, "predicted_wind_speed_10m": 7.07, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 9.61, "predicted_wind_speed_10m": 8.89, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 10.23, "predicted_wind_speed_10m": 10.6, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 10.61, "predicted_wind_speed_10m": 12.07, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 10.73, "predicted_wind_speed_10m": 13.19, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 10.59, "predicted_wind_speed_10m": 13.88, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 10.17, "predicted_wind_speed_10m": 14.1, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 9.53, "predicted_wind_speed_10m": 13.81, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 8.69, "predicted_wind_speed_10m": 13.05, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 7.71, "predicted_wind_speed_10m": 11.86, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 6.67, "predicted_wind_speed_10m": 10.32, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 5.63, "predicted_wind_speed_10m": 8.52, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 4.65, "predicted_wind_speed_10m": 6.6, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 3.82, "predicted_wind_speed_10m": 4.68, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 3.18, "predicted_wind_speed_10m": 2.9, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 2.77, "predicted_wind_speed_10m": 1.36, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 2.64, "predicted_wind_speed_10m": 0.19, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 2.77, "predicted_wind_speed_10m": 0, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 3.17, "predicted_wind_speed_10m": 0, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 3.81, "predicted_wind_speed_10m": 0, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 4.64, "predicted_wind_speed_10m": 0.17, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 5.61, "predicted_wind_speed_10m": 1.33, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 6.65, "predicted_wind_speed_10m": 2.86, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 7.68, "predicted_wind_speed_10m": 4.63, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 8.65, "predicted_wind_speed_10m": 6.54, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 9.48, "predicted_wind_speed_10m": 8.44, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 10.12, "predicted_wind_speed_10m": 10.22, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 10.52, "predicted_wind_speed_10m": 11.74, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 10.66, "predicted_wind_speed_10m": 12.91, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 10.52, "predicted_wind_speed_10m": 13.65, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 10.12, "predicted_wind_speed_10m": 13.9, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 9.48, "predicted_wind_speed_10m": 13.64, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 8.65, "predicted_wind_speed_10m": 12.91, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 7.68, "predicted_wind_speed_10m": 11.74, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 6.64, "predicted_wind_speed_10m": 10.21, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 5.6, "predicted_wind_speed_10m": 8.43, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 4.63, "predicted_wind_speed_10m": 6.53, "method": "sma", "location": "New York"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 3.8, "predicted_wind_speed_10m": 4.62, "method": "sma", "location": "New York"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 3.16, "predicted_wind_speed_10m": 2.84, "method": "sma", "location": "New York"}
+{"time": "2026-12-03T01:00:00", "predicted_temperature_2m": 3.1, "predicted_wind_speed_10m": 3.7, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T02:00:00", "predicted_temperature_2m": 2.62, "predicted_wind_speed_10m": 2.21, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T03:00:00", "predicted_temperature_2m": 2.46, "predicted_wind_speed_10m": 1.21, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T04:00:00", "predicted_temperature_2m": 2.62, "predicted_wind_speed_10m": 0.73, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T05:00:00", "predicted_temperature_2m": 3.05, "predicted_wind_speed_10m": 0.78, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 3.7, "predicted_wind_speed_10m": 1.35, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 4.52, "predicted_wind_speed_10m": 2.38, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 5.43, "predicted_wind_speed_10m": 3.79, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 6.36, "predicted_wind_speed_10m": 5.46, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 7.24, "predicted_wind_speed_10m": 7.28, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 7.99, "predicted_wind_speed_10m": 9.12, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 8.56, "predicted_wind_speed_10m": 10.83, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 8.9, "predicted_wind_speed_10m": 12.3, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 8.99, "predicted_wind_speed_10m": 13.43, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 8.81, "predicted_wind_speed_10m": 14.13, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 8.38, "predicted_wind_speed_10m": 14.34, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 7.71, "predicted_wind_speed_10m": 14.07, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 6.85, "predicted_wind_speed_10m": 13.31, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 5.86, "predicted_wind_speed_10m": 12.12, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 4.8, "predicted_wind_speed_10m": 10.57, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 3.75, "predicted_wind_speed_10m": 8.78, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 2.77, "predicted_wind_speed_10m": 6.86, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 1.92, "predicted_wind_speed_10m": 4.95, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 1.27, "predicted_wind_speed_10m": 3.16, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 0.87, "predicted_wind_speed_10m": 1.63, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 0.72, "predicted_wind_speed_10m": 0.45, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 0.85, "predicted_wind_speed_10m": 0, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 1.25, "predicted_wind_speed_10m": 0, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 1.88, "predicted_wind_speed_10m": 0, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 2.71, "predicted_wind_speed_10m": 0.43, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 3.68, "predicted_wind_speed_10m": 1.6, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 4.71, "predicted_wind_speed_10m": 3.12, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 5.75, "predicted_wind_speed_10m": 4.9, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 6.72, "predicted_wind_speed_10m": 6.8, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 7.55, "predicted_wind_speed_10m": 8.71, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 8.19, "predicted_wind_speed_10m": 10.48, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 8.59, "predicted_wind_speed_10m": 12.01, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 8.72, "predicted_wind_speed_10m": 13.18, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 8.58, "predicted_wind_speed_10m": 13.91, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 8.18, "predicted_wind_speed_10m": 14.16, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 7.54, "predicted_wind_speed_10m": 13.91, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 6.71, "predicted_wind_speed_10m": 13.18, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 5.74, "predicted_wind_speed_10m": 12.0, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 4.7, "predicted_wind_speed_10m": 10.48, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 3.66, "predicted_wind_speed_10m": 8.7, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 2.69, "predicted_wind_speed_10m": 6.79, "method": "ema", "location": "New York"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 1.86, "predicted_wind_speed_10m": 4.89, "method": "ema", "location": "New York"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 1.22, "predicted_wind_speed_10m": 3.11, "method": "ema", "location": "New York"}
+{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 9.81, "predicted_wind_speed_10m": 16.58, "method": "linear", "location": "London"}
+{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 10.44, "predicted_wind_speed_10m": 17.21, "method": "linear", "location": "London"}
+{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 11.07, "predicted_wind_speed_10m": 18.06, "method": "linear", "location": "London"}
+{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 11.67, "predicted_wind_speed_10m": 19.06, "method": "linear", "location": "London"}
+{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 12.22, "predicted_wind_speed_10m": 20.15, "method": "linear", "location": "London"}
+{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 12.7, "predicted_wind_speed_10m": 21.24, "method": "linear", "location": "London"}
+{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 13.07, "predicted_wind_speed_10m": 22.27, "method": "linear", "location": "London"}
+{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 13.34, "predicted_wind_speed_10m": 23.17, "method": "linear", "location": "London"}
+{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 13.48, "predicted_wind_speed_10m": 23.87, "method": "linear", "location": "London"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 13.5, "predicted_wind_speed_10m": 24.34, "method": "linear", "location": "London"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 13.4, "predicted_wind_speed_10m": 24.55, "method": "linear", "location": "London"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 13.19, "predicted_wind_speed_10m": 24.48, "method": "linear", "location": "London"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 12.9, "predicted_wind_speed_10m": 24.15, "method": "linear", "location": "London"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 12.54, "predicted_wind_speed_10m": 23.57, "method": "linear", "location": "London"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 12.15, "predicted_wind_speed_10m": 22.81, "method": "linear", "location": "London"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 11.76, "predicted_wind_speed_10m": 21.9, "method": "linear", "location": "London"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 11.39, "predicted_wind_speed_10m": 20.93, "method": "linear", "location": "London"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 11.08, "predicted_wind_speed_10m": 19.95, "method": "linear", "location": "London"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 10.84, "predicted_wind_speed_10m": 19.05, "method": "linear", "location": "London"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 10.7, "predicted_wind_speed_10m": 18.29, "method": "linear", "location": "London"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 10.68, "predicted_wind_speed_10m": 17.73, "method": "linear", "location": "London"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 10.76, "predicted_wind_speed_10m": 17.41, "method": "linear", "location": "London"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 10.96, "predicted_wind_speed_10m": 17.35, "method": "linear", "location": "London"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 11.25, "predicted_wind_speed_10m": 17.58, "method": "linear", "location": "London"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 11.63, "predicted_wind_speed_10m": 18.08, "method": "linear", "location": "London"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 12.06, "predicted_wind_speed_10m": 18.81, "method": "linear", "location": "London"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 12.52, "predicted_wind_speed_10m": 19.75, "method": "linear", "location": "London"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 12.97, "predicted_wind_speed_10m": 20.82, "method": "linear", "location": "London"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 13.4, "predicted_wind_speed_10m": 21.97, "method": "linear", "location": "London"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 13.77, "predicted_wind_speed_10m": 23.12, "method": "linear", "location": "London"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 14.06, "predicted_wind_speed_10m": 24.19, "method": "linear", "location": "London"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 14.25, "predicted_wind_speed_10m": 25.13, "method": "linear", "location": "London"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 14.33, "predicted_wind_speed_10m": 25.86, "method": "linear", "location": "London"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 14.3, "predicted_wind_speed_10m": 26.36, "method": "linear", "location": "London"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 14.15, "predicted_wind_speed_10m": 26.59, "method": "linear", "location": "London"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 13.9, "predicted_wind_speed_10m": 26.54, "method": "linear", "location": "London"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 13.58, "predicted_wind_speed_10m": 26.23, "method": "linear", "location": "London"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 13.19, "predicted_wind_speed_10m": 25.67, "method": "linear", "location": "London"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 12.78, "predicted_wind_speed_10m": 24.91, "method": "linear", "location": "London"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 12.36, "predicted_wind_speed_10m": 24.02, "method": "linear", "location": "London"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 11.98, "predicted_wind_speed_10m": 23.05, "method": "linear", "location": "London"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 11.65, "predicted_wind_speed_10m": 22.08, "method": "linear", "location": "London"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 11.4, "predicted_wind_speed_10m": 21.19, "method": "linear", "location": "London"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 11.25, "predicted_wind_speed_10m": 20.43, "method": "linear", "location": "London"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 11.22, "predicted_wind_speed_10m": 19.88, "method": "linear", "location": "London"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 11.3, "predicted_wind_speed_10m": 19.56, "method": "linear", "location": "London"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 11.48, "predicted_wind_speed_10m": 19.51, "method": "linear", "location": "London"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 11.77, "predicted_wind_speed_10m": 19.74, "method": "linear", "location": "London"}
+{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 9.38, "predicted_wind_speed_10m": 16.04, "method": "sma", "location": "London"}
+{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 9.64, "predicted_wind_speed_10m": 16.21, "method": "sma", "location": "London"}
+{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 9.95, "predicted_wind_speed_10m": 16.65, "method": "sma", "location": "London"}
+{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 10.28, "predicted_wind_speed_10m": 17.29, "method": "sma", "location": "London"}
+{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 10.59, "predicted_wind_speed_10m": 18.05, "method": "sma", "location": "London"}
+{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 10.87, "predicted_wind_speed_10m": 18.86, "method": "sma", "location": "London"}
+{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 11.07, "predicted_wind_speed_10m": 19.63, "method": "sma", "location": "London"}
+{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 11.18, "predicted_wind_speed_10m": 20.3, "method": "sma", "location": "London"}
+{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 11.19, "predicted_wind_speed_10m": 20.79, "method": "sma", "location": "London"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 11.09, "predicted_wind_speed_10m": 21.07, "method": "sma", "location": "London"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 10.89, "predicted_wind_speed_10m": 21.1, "method": "sma", "location": "London"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 10.6, "predicted_wind_speed_10m": 20.86, "method": "sma", "location": "London"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 10.22, "predicted_wind_speed_10m": 20.37, "method": "sma", "location": "London"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 9.8, "predicted_wind_speed_10m": 19.66, "method": "sma", "location": "London"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 9.34, "predicted_wind_speed_10m": 18.75, "method": "sma", "location": "London"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 8.89, "predicted_wind_speed_10m": 17.72, "method": "sma", "location": "London"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 8.47, "predicted_wind_speed_10m": 16.62, "method": "sma", "location": "London"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 8.11, "predicted_wind_speed_10m": 15.53, "method": "sma", "location": "London"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 7.84, "predicted_wind_speed_10m": 14.51, "method": "sma", "location": "London"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 7.66, "predicted_wind_speed_10m": 13.64, "method": "sma", "location": "London"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 7.6, "predicted_wind_speed_10m": 12.97, "method": "sma", "location": "London"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 7.65, "predicted_wind_speed_10m": 12.54, "method": "sma", "location": "London"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 7.81, "predicted_wind_speed_10m": 12.39, "method": "sma", "location": "London"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 8.07, "predicted_wind_speed_10m": 12.52, "method": "sma", "location": "London"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 8.42, "predicted_wind_speed_10m": 12.91, "method": "sma", "location": "London"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 8.82, "predicted_wind_speed_10m": 13.55, "method": "sma", "location": "London"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 9.26, "predicted_wind_speed_10m": 14.39, "method": "sma", "location": "London"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 9.69, "predicted_wind_speed_10m": 15.37, "method": "sma", "location": "London"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 10.09, "predicted_wind_speed_10m": 16.42, "method": "sma", "location": "London"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 10.44, "predicted_wind_speed_10m": 17.47, "method": "sma", "location": "London"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 10.71, "predicted_wind_speed_10m": 18.45, "method": "sma", "location": "London"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 10.87, "predicted_wind_speed_10m": 19.29, "method": "sma", "location": "London"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 10.93, "predicted_wind_speed_10m": 19.94, "method": "sma", "location": "London"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 10.87, "predicted_wind_speed_10m": 20.34, "method": "sma", "location": "London"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 10.7, "predicted_wind_speed_10m": 20.48, "method": "sma", "location": "London"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 10.44, "predicted_wind_speed_10m": 20.34, "method": "sma", "location": "London"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 10.09, "predicted_wind_speed_10m": 19.93, "method": "sma", "location": "London"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 9.68, "predicted_wind_speed_10m": 19.28, "method": "sma", "location": "London"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 9.24, "predicted_wind_speed_10m": 18.43, "method": "sma", "location": "London"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 8.81, "predicted_wind_speed_10m": 17.45, "method": "sma", "location": "London"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 8.4, "predicted_wind_speed_10m": 16.39, "method": "sma", "location": "London"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 8.05, "predicted_wind_speed_10m": 15.33, "method": "sma", "location": "London"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 7.78, "predicted_wind_speed_10m": 14.35, "method": "sma", "location": "London"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 7.62, "predicted_wind_speed_10m": 13.5, "method": "sma", "location": "London"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 7.56, "predicted_wind_speed_10m": 12.85, "method": "sma", "location": "London"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 7.62, "predicted_wind_speed_10m": 12.44, "method": "sma", "location": "London"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 7.78, "predicted_wind_speed_10m": 12.3, "method": "sma", "location": "London"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 8.05, "predicted_wind_speed_10m": 12.44, "method": "sma", "location": "London"}
+{"time": "2026-12-03T06:00:00", "predicted_temperature_2m": 9.37, "predicted_wind_speed_10m": 16.02, "method": "ema", "location": "London"}
+{"time": "2026-12-03T07:00:00", "predicted_temperature_2m": 9.62, "predicted_wind_speed_10m": 16.17, "method": "ema", "location": "London"}
+{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 9.92, "predicted_wind_speed_10m": 16.59, "method": "ema", "location": "London"}
+{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 10.24, "predicted_wind_speed_10m": 17.21, "method": "ema", "location": "London"}
+{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 10.55, "predicted_wind_speed_10m": 17.96, "method": "ema", "location": "London"}
+{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 10.82, "predicted_wind_speed_10m": 18.75, "method": "ema", "location": "London"}
+{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 11.02, "predicted_wind_speed_10m": 19.52, "method": "ema", "location": "London"}
+{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 11.13, "predicted_wind_speed_10m": 20.17, "method": "ema", "location": "London"}
+{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 11.14, "predicted_wind_speed_10m": 20.66, "method": "ema", "location": "London"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 11.04, "predicted_wind_speed_10m": 20.93, "method": "ema", "location": "London"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 10.83, "predicted_wind_speed_10m": 20.96, "method": "ema", "location": "London"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 10.53, "predicted_wind_speed_10m": 20.72, "method": "ema", "location": "London"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 10.16, "predicted_wind_speed_10m": 20.23, "method": "ema", "location": "London"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 9.73, "predicted_wind_speed_10m": 19.51, "method": "ema", "location": "London"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 9.28, "predicted_wind_speed_10m": 18.6, "method": "ema", "location": "London"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 8.82, "predicted_wind_speed_10m": 17.56, "method": "ema", "location": "London"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 8.4, "predicted_wind_speed_10m": 16.46, "method": "ema", "location": "London"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 8.04, "predicted_wind_speed_10m": 15.37, "method": "ema", "location": "London"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 7.77, "predicted_wind_speed_10m": 14.35, "method": "ema", "location": "London"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 7.59, "predicted_wind_speed_10m": 13.48, "method": "ema", "location": "London"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 7.53, "predicted_wind_speed_10m": 12.81, "method": "ema", "location": "London"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 7.58, "predicted_wind_speed_10m": 12.38, "method": "ema", "location": "London"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 7.74, "predicted_wind_speed_10m": 12.23, "method": "ema", "location": "London"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 8.0, "predicted_wind_speed_10m": 12.35, "method": "ema", "location": "London"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 8.35, "predicted_wind_speed_10m": 12.75, "method": "ema", "location": "London"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 8.75, "predicted_wind_speed_10m": 13.38, "method": "ema", "location": "London"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 9.18, "predicted_wind_speed_10m": 14.22, "method": "ema", "location": "London"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 9.62, "predicted_wind_speed_10m": 15.2, "method": "ema", "location": "London"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 10.02, "predicted_wind_speed_10m": 16.25, "method": "ema", "location": "London"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 10.37, "predicted_wind_speed_10m": 17.3, "method": "ema", "location": "London"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 10.63, "predicted_wind_speed_10m": 18.28, "method": "ema", "location": "London"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 10.8, "predicted_wind_speed_10m": 19.12, "method": "ema", "location": "London"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 10.86, "predicted_wind_speed_10m": 19.77, "method": "ema", "location": "London"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 10.8, "predicted_wind_speed_10m": 20.17, "method": "ema", "location": "London"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 10.63, "predicted_wind_speed_10m": 20.31, "method": "ema", "location": "London"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 10.36, "predicted_wind_speed_10m": 20.17, "method": "ema", "location": "London"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 10.01, "predicted_wind_speed_10m": 19.76, "method": "ema", "location": "London"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 9.61, "predicted_wind_speed_10m": 19.11, "method": "ema", "location": "London"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 9.17, "predicted_wind_speed_10m": 18.26, "method": "ema", "location": "London"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 8.74, "predicted_wind_speed_10m": 17.28, "method": "ema", "location": "London"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 8.33, "predicted_wind_speed_10m": 16.22, "method": "ema", "location": "London"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 7.98, "predicted_wind_speed_10m": 15.16, "method": "ema", "location": "London"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 7.71, "predicted_wind_speed_10m": 14.18, "method": "ema", "location": "London"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 7.54, "predicted_wind_speed_10m": 13.33, "method": "ema", "location": "London"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 7.49, "predicted_wind_speed_10m": 12.68, "method": "ema", "location": "London"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 7.54, "predicted_wind_speed_10m": 12.27, "method": "ema", "location": "London"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 7.71, "predicted_wind_speed_10m": 12.13, "method": "ema", "location": "London"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 7.98, "predicted_wind_speed_10m": 12.27, "method": "ema", "location": "London"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 34.13, "predicted_wind_speed_10m": 11.44, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 33.04, "predicted_wind_speed_10m": 12.17, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 31.86, "predicted_wind_speed_10m": 12.17, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 30.66, "predicted_wind_speed_10m": 11.57, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 29.51, "predicted_wind_speed_10m": 10.51, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 28.45, "predicted_wind_speed_10m": 9.17, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 27.57, "predicted_wind_speed_10m": 7.71, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 26.91, "predicted_wind_speed_10m": 6.3, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 26.51, "predicted_wind_speed_10m": 5.08, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 26.4, "predicted_wind_speed_10m": 4.2, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 26.58, "predicted_wind_speed_10m": 3.75, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 27.04, "predicted_wind_speed_10m": 3.79, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 27.75, "predicted_wind_speed_10m": 4.37, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 28.67, "predicted_wind_speed_10m": 5.45, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 29.73, "predicted_wind_speed_10m": 7.0, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 30.87, "predicted_wind_speed_10m": 8.93, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 32.02, "predicted_wind_speed_10m": 11.11, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 33.11, "predicted_wind_speed_10m": 13.43, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 34.05, "predicted_wind_speed_10m": 15.72, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 34.81, "predicted_wind_speed_10m": 17.86, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 35.33, "predicted_wind_speed_10m": 19.7, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 35.58, "predicted_wind_speed_10m": 21.12, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 35.56, "predicted_wind_speed_10m": 22.04, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 35.27, "predicted_wind_speed_10m": 22.4, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 34.75, "predicted_wind_speed_10m": 22.18, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 34.02, "predicted_wind_speed_10m": 21.4, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 33.17, "predicted_wind_speed_10m": 20.13, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 32.24, "predicted_wind_speed_10m": 18.45, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 31.31, "predicted_wind_speed_10m": 16.47, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 30.46, "predicted_wind_speed_10m": 14.35, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 29.74, "predicted_wind_speed_10m": 12.23, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 29.22, "predicted_wind_speed_10m": 10.25, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 28.94, "predicted_wind_speed_10m": 8.55, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 28.93, "predicted_wind_speed_10m": 7.26, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 29.2, "predicted_wind_speed_10m": 6.46, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 29.73, "predicted_wind_speed_10m": 6.21, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 30.5, "predicted_wind_speed_10m": 6.53, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T06:00:00", "predicted_temperature_2m": 31.47, "predicted_wind_speed_10m": 7.41, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T07:00:00", "predicted_temperature_2m": 32.58, "predicted_wind_speed_10m": 8.77, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T08:00:00", "predicted_temperature_2m": 33.77, "predicted_wind_speed_10m": 10.55, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T09:00:00", "predicted_temperature_2m": 34.95, "predicted_wind_speed_10m": 12.6, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T10:00:00", "predicted_temperature_2m": 36.06, "predicted_wind_speed_10m": 14.8, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T11:00:00", "predicted_temperature_2m": 37.03, "predicted_wind_speed_10m": 17.01, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T12:00:00", "predicted_temperature_2m": 37.8, "predicted_wind_speed_10m": 19.06, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T13:00:00", "predicted_temperature_2m": 38.34, "predicted_wind_speed_10m": 20.83, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T14:00:00", "predicted_temperature_2m": 38.61, "predicted_wind_speed_10m": 22.19, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T15:00:00", "predicted_temperature_2m": 38.6, "predicted_wind_speed_10m": 23.06, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-05T16:00:00", "predicted_temperature_2m": 38.32, "predicted_wind_speed_10m": 23.38, "method": "linear", "location": "Sydney"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 34.43, "predicted_wind_speed_10m": 11.09, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 33.56, "predicted_wind_speed_10m": 11.51, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 32.57, "predicted_wind_speed_10m": 11.25, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 31.5, "predicted_wind_speed_10m": 10.42, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 30.43, "predicted_wind_speed_10m": 9.17, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 29.44, "predicted_wind_speed_10m": 7.65, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 28.59, "predicted_wind_speed_10m": 6.04, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 27.93, "predicted_wind_speed_10m": 4.49, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 27.52, "predicted_wind_speed_10m": 3.16, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 27.38, "predicted_wind_speed_10m": 2.17, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 27.51, "predicted_wind_speed_10m": 1.62, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 27.91, "predicted_wind_speed_10m": 1.58, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 28.55, "predicted_wind_speed_10m": 2.08, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 29.39, "predicted_wind_speed_10m": 3.09, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 30.37, "predicted_wind_speed_10m": 4.58, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 31.42, "predicted_wind_speed_10m": 6.44, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 32.47, "predicted_wind_speed_10m": 8.58, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 33.45, "predicted_wind_speed_10m": 10.84, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 34.29, "predicted_wind_speed_10m": 13.09, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 34.94, "predicted_wind_speed_10m": 15.18, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 35.34, "predicted_wind_speed_10m": 16.97, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 35.48, "predicted_wind_speed_10m": 18.35, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 35.34, "predicted_wind_speed_10m": 19.23, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 34.93, "predicted_wind_speed_10m": 19.55, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 34.29, "predicted_wind_speed_10m": 19.29, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 33.44, "predicted_wind_speed_10m": 18.48, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 32.46, "predicted_wind_speed_10m": 17.17, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 31.41, "predicted_wind_speed_10m": 15.45, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 30.36, "predicted_wind_speed_10m": 13.45, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 29.38, "predicted_wind_speed_10m": 11.29, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 28.53, "predicted_wind_speed_10m": 9.13, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 27.89, "predicted_wind_speed_10m": 7.12, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 27.48, "predicted_wind_speed_10m": 5.39, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 27.34, "predicted_wind_speed_10m": 4.07, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 27.48, "predicted_wind_speed_10m": 3.24, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 27.89, "predicted_wind_speed_10m": 2.95, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 28.53, "predicted_wind_speed_10m": 3.24, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T06:00:00", "predicted_temperature_2m": 29.38, "predicted_wind_speed_10m": 4.09, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T07:00:00", "predicted_temperature_2m": 30.36, "predicted_wind_speed_10m": 5.42, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T08:00:00", "predicted_temperature_2m": 31.41, "predicted_wind_speed_10m": 7.16, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T09:00:00", "predicted_temperature_2m": 32.46, "predicted_wind_speed_10m": 9.18, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T10:00:00", "predicted_temperature_2m": 33.44, "predicted_wind_speed_10m": 11.36, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T11:00:00", "predicted_temperature_2m": 34.28, "predicted_wind_speed_10m": 13.53, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T12:00:00", "predicted_temperature_2m": 34.93, "predicted_wind_speed_10m": 15.55, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T13:00:00", "predicted_temperature_2m": 35.34, "predicted_wind_speed_10m": 17.29, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T14:00:00", "predicted_temperature_2m": 35.48, "predicted_wind_speed_10m": 18.62, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T15:00:00", "predicted_temperature_2m": 35.34, "predicted_wind_speed_10m": 19.46, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-05T16:00:00", "predicted_temperature_2m": 34.93, "predicted_wind_speed_10m": 19.75, "method": "sma", "location": "Sydney"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 34.96, "predicted_wind_speed_10m": 11.17, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 34.54, "predicted_wind_speed_10m": 11.65, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 33.93, "predicted_wind_speed_10m": 11.44, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 33.18, "predicted_wind_speed_10m": 10.66, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 32.39, "predicted_wind_speed_10m": 9.45, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 31.64, "predicted_wind_speed_10m": 7.97, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 30.98, "predicted_wind_speed_10m": 6.38, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 30.5, "predicted_wind_speed_10m": 4.86, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 30.23, "predicted_wind_speed_10m": 3.55, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 30.21, "predicted_wind_speed_10m": 2.57, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 30.45, "predicted_wind_speed_10m": 2.04, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 30.94, "predicted_wind_speed_10m": 2.02, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 31.65, "predicted_wind_speed_10m": 2.52, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 32.56, "predicted_wind_speed_10m": 3.55, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 33.59, "predicted_wind_speed_10m": 5.04, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 34.69, "predicted_wind_speed_10m": 6.91, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 35.78, "predicted_wind_speed_10m": 9.05, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 36.79, "predicted_wind_speed_10m": 11.32, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 37.66, "predicted_wind_speed_10m": 13.57, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 38.33, "predicted_wind_speed_10m": 15.66, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 38.75, "predicted_wind_speed_10m": 17.46, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 38.91, "predicted_wind_speed_10m": 18.84, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 38.78, "predicted_wind_speed_10m": 19.72, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 38.39, "predicted_wind_speed_10m": 20.05, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 37.75, "predicted_wind_speed_10m": 19.79, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 36.92, "predicted_wind_speed_10m": 18.98, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 35.95, "predicted_wind_speed_10m": 17.67, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 34.9, "predicted_wind_speed_10m": 15.95, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 33.85, "predicted_wind_speed_10m": 13.95, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 32.88, "predicted_wind_speed_10m": 11.79, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 32.04, "predicted_wind_speed_10m": 9.63, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 31.39, "predicted_wind_speed_10m": 7.62, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 30.99, "predicted_wind_speed_10m": 5.89, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 30.86, "predicted_wind_speed_10m": 4.57, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 31.0, "predicted_wind_speed_10m": 3.74, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 31.4, "predicted_wind_speed_10m": 3.46, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 32.05, "predicted_wind_speed_10m": 3.75, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T06:00:00", "predicted_temperature_2m": 32.89, "predicted_wind_speed_10m": 4.59, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T07:00:00", "predicted_temperature_2m": 33.88, "predicted_wind_speed_10m": 5.92, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T08:00:00", "predicted_temperature_2m": 34.93, "predicted_wind_speed_10m": 7.66, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T09:00:00", "predicted_temperature_2m": 35.98, "predicted_wind_speed_10m": 9.69, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T10:00:00", "predicted_temperature_2m": 36.96, "predicted_wind_speed_10m": 11.86, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T11:00:00", "predicted_temperature_2m": 37.81, "predicted_wind_speed_10m": 14.03, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T12:00:00", "predicted_temperature_2m": 38.45, "predicted_wind_speed_10m": 16.05, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T13:00:00", "predicted_temperature_2m": 38.86, "predicted_wind_speed_10m": 17.79, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T14:00:00", "predicted_temperature_2m": 39.0, "predicted_wind_speed_10m": 19.13, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T15:00:00", "predicted_temperature_2m": 38.86, "predicted_wind_speed_10m": 19.96, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-05T16:00:00", "predicted_temperature_2m": 38.46, "predicted_wind_speed_10m": 20.25, "method": "ema", "location": "Sydney"}
+{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 7.08, "predicted_wind_speed_10m": 21.04, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 7.54, "predicted_wind_speed_10m": 24.44, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 7.96, "predicted_wind_speed_10m": 27.98, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 8.33, "predicted_wind_speed_10m": 31.48, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 8.64, "predicted_wind_speed_10m": 34.71, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 8.88, "predicted_wind_speed_10m": 37.48, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 9.04, "predicted_wind_speed_10m": 39.63, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 9.13, "predicted_wind_speed_10m": 41.01, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 9.15, "predicted_wind_speed_10m": 41.57, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 9.11, "predicted_wind_speed_10m": 41.26, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 9.01, "predicted_wind_speed_10m": 40.12, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 8.88, "predicted_wind_speed_10m": 38.23, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 8.73, "predicted_wind_speed_10m": 35.74, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 8.57, "predicted_wind_speed_10m": 32.82, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 8.43, "predicted_wind_speed_10m": 29.67, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 8.32, "predicted_wind_speed_10m": 26.52, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 8.25, "predicted_wind_speed_10m": 23.57, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 8.23, "predicted_wind_speed_10m": 21.04, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 8.28, "predicted_wind_speed_10m": 19.1, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 8.39, "predicted_wind_speed_10m": 17.89, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 8.56, "predicted_wind_speed_10m": 17.49, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 8.78, "predicted_wind_speed_10m": 17.92, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 9.05, "predicted_wind_speed_10m": 19.17, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 9.36, "predicted_wind_speed_10m": 21.14, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 9.68, "predicted_wind_speed_10m": 23.7, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 9.99, "predicted_wind_speed_10m": 26.69, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 10.29, "predicted_wind_speed_10m": 29.89, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 10.56, "predicted_wind_speed_10m": 33.09, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 10.78, "predicted_wind_speed_10m": 36.07, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 10.95, "predicted_wind_speed_10m": 38.63, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 11.05, "predicted_wind_speed_10m": 40.6, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 11.09, "predicted_wind_speed_10m": 41.83, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 11.07, "predicted_wind_speed_10m": 42.25, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 10.99, "predicted_wind_speed_10m": 41.83, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 10.86, "predicted_wind_speed_10m": 40.6, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 10.7, "predicted_wind_speed_10m": 38.64, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 10.52, "predicted_wind_speed_10m": 36.08, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 10.35, "predicted_wind_speed_10m": 33.1, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 10.19, "predicted_wind_speed_10m": 29.9, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 10.06, "predicted_wind_speed_10m": 26.7, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 9.98, "predicted_wind_speed_10m": 23.72, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 9.95, "predicted_wind_speed_10m": 21.16, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 9.99, "predicted_wind_speed_10m": 19.2, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 10.09, "predicted_wind_speed_10m": 17.96, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 10.26, "predicted_wind_speed_10m": 17.54, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 10.48, "predicted_wind_speed_10m": 17.96, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-05T06:00:00", "predicted_temperature_2m": 10.74, "predicted_wind_speed_10m": 19.19, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-05T07:00:00", "predicted_temperature_2m": 11.04, "predicted_wind_speed_10m": 21.15, "method": "linear", "location": "Helsinki"}
+{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 6.85, "predicted_wind_speed_10m": 20.65, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 7.1, "predicted_wind_speed_10m": 23.7, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 7.33, "predicted_wind_speed_10m": 26.96, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 7.53, "predicted_wind_speed_10m": 30.21, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 7.68, "predicted_wind_speed_10m": 33.24, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 7.78, "predicted_wind_speed_10m": 35.83, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 7.82, "predicted_wind_speed_10m": 37.83, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 7.78, "predicted_wind_speed_10m": 39.09, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 7.69, "predicted_wind_speed_10m": 39.54, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 7.54, "predicted_wind_speed_10m": 39.14, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 7.35, "predicted_wind_speed_10m": 37.92, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 7.12, "predicted_wind_speed_10m": 35.97, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 6.87, "predicted_wind_speed_10m": 33.43, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 6.63, "predicted_wind_speed_10m": 30.46, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 6.4, "predicted_wind_speed_10m": 27.27, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 6.2, "predicted_wind_speed_10m": 24.08, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 6.05, "predicted_wind_speed_10m": 21.11, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 5.96, "predicted_wind_speed_10m": 18.56, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 5.92, "predicted_wind_speed_10m": 16.6, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 5.96, "predicted_wind_speed_10m": 15.37, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 6.05, "predicted_wind_speed_10m": 14.96, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 6.2, "predicted_wind_speed_10m": 15.38, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 6.4, "predicted_wind_speed_10m": 16.62, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 6.63, "predicted_wind_speed_10m": 18.58, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 6.87, "predicted_wind_speed_10m": 21.14, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 7.12, "predicted_wind_speed_10m": 24.12, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 7.35, "predicted_wind_speed_10m": 27.32, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 7.55, "predicted_wind_speed_10m": 30.52, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 7.7, "predicted_wind_speed_10m": 33.49, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 7.79, "predicted_wind_speed_10m": 36.05, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 7.82, "predicted_wind_speed_10m": 38.02, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 7.79, "predicted_wind_speed_10m": 39.25, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 7.7, "predicted_wind_speed_10m": 39.67, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 7.55, "predicted_wind_speed_10m": 39.25, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 7.35, "predicted_wind_speed_10m": 38.02, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 7.12, "predicted_wind_speed_10m": 36.06, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 6.87, "predicted_wind_speed_10m": 33.5, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 6.63, "predicted_wind_speed_10m": 30.52, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 6.4, "predicted_wind_speed_10m": 27.32, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 6.2, "predicted_wind_speed_10m": 24.13, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 6.05, "predicted_wind_speed_10m": 21.15, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 5.96, "predicted_wind_speed_10m": 18.59, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 5.92, "predicted_wind_speed_10m": 16.63, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 5.96, "predicted_wind_speed_10m": 15.4, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 6.05, "predicted_wind_speed_10m": 14.97, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 6.2, "predicted_wind_speed_10m": 15.4, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-05T06:00:00", "predicted_temperature_2m": 6.4, "predicted_wind_speed_10m": 16.63, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-05T07:00:00", "predicted_temperature_2m": 6.63, "predicted_wind_speed_10m": 18.59, "method": "sma", "location": "Helsinki"}
+{"time": "2026-12-03T08:00:00", "predicted_temperature_2m": 6.85, "predicted_wind_speed_10m": 19.53, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T09:00:00", "predicted_temperature_2m": 7.09, "predicted_wind_speed_10m": 21.63, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T10:00:00", "predicted_temperature_2m": 7.32, "predicted_wind_speed_10m": 24.09, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T11:00:00", "predicted_temperature_2m": 7.52, "predicted_wind_speed_10m": 26.65, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T12:00:00", "predicted_temperature_2m": 7.67, "predicted_wind_speed_10m": 29.09, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T13:00:00", "predicted_temperature_2m": 7.76, "predicted_wind_speed_10m": 31.2, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T14:00:00", "predicted_temperature_2m": 7.79, "predicted_wind_speed_10m": 32.77, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T15:00:00", "predicted_temperature_2m": 7.76, "predicted_wind_speed_10m": 33.68, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T16:00:00", "predicted_temperature_2m": 7.67, "predicted_wind_speed_10m": 33.82, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T17:00:00", "predicted_temperature_2m": 7.52, "predicted_wind_speed_10m": 33.16, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T18:00:00", "predicted_temperature_2m": 7.32, "predicted_wind_speed_10m": 31.72, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T19:00:00", "predicted_temperature_2m": 7.09, "predicted_wind_speed_10m": 29.59, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T20:00:00", "predicted_temperature_2m": 6.84, "predicted_wind_speed_10m": 26.88, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T21:00:00", "predicted_temperature_2m": 6.6, "predicted_wind_speed_10m": 23.78, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T22:00:00", "predicted_temperature_2m": 6.37, "predicted_wind_speed_10m": 20.48, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-03T23:00:00", "predicted_temperature_2m": 6.17, "predicted_wind_speed_10m": 17.19, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T00:00:00", "predicted_temperature_2m": 6.02, "predicted_wind_speed_10m": 14.14, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T01:00:00", "predicted_temperature_2m": 5.93, "predicted_wind_speed_10m": 11.51, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T02:00:00", "predicted_temperature_2m": 5.89, "predicted_wind_speed_10m": 9.5, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T03:00:00", "predicted_temperature_2m": 5.93, "predicted_wind_speed_10m": 8.22, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T04:00:00", "predicted_temperature_2m": 6.02, "predicted_wind_speed_10m": 7.75, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T05:00:00", "predicted_temperature_2m": 6.17, "predicted_wind_speed_10m": 8.14, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T06:00:00", "predicted_temperature_2m": 6.37, "predicted_wind_speed_10m": 9.35, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T07:00:00", "predicted_temperature_2m": 6.6, "predicted_wind_speed_10m": 11.28, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T08:00:00", "predicted_temperature_2m": 6.84, "predicted_wind_speed_10m": 13.82, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T09:00:00", "predicted_temperature_2m": 7.09, "predicted_wind_speed_10m": 16.78, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T10:00:00", "predicted_temperature_2m": 7.32, "predicted_wind_speed_10m": 19.96, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T11:00:00", "predicted_temperature_2m": 7.51, "predicted_wind_speed_10m": 23.15, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T12:00:00", "predicted_temperature_2m": 7.67, "predicted_wind_speed_10m": 26.12, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T13:00:00", "predicted_temperature_2m": 7.76, "predicted_wind_speed_10m": 28.66, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T14:00:00", "predicted_temperature_2m": 7.79, "predicted_wind_speed_10m": 30.62, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T15:00:00", "predicted_temperature_2m": 7.76, "predicted_wind_speed_10m": 31.85, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T16:00:00", "predicted_temperature_2m": 7.67, "predicted_wind_speed_10m": 32.26, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T17:00:00", "predicted_temperature_2m": 7.51, "predicted_wind_speed_10m": 31.84, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T18:00:00", "predicted_temperature_2m": 7.32, "predicted_wind_speed_10m": 30.6, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T19:00:00", "predicted_temperature_2m": 7.09, "predicted_wind_speed_10m": 28.63, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T20:00:00", "predicted_temperature_2m": 6.84, "predicted_wind_speed_10m": 26.07, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T21:00:00", "predicted_temperature_2m": 6.6, "predicted_wind_speed_10m": 23.09, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T22:00:00", "predicted_temperature_2m": 6.37, "predicted_wind_speed_10m": 19.89, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-04T23:00:00", "predicted_temperature_2m": 6.17, "predicted_wind_speed_10m": 16.69, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-05T00:00:00", "predicted_temperature_2m": 6.02, "predicted_wind_speed_10m": 13.71, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-05T01:00:00", "predicted_temperature_2m": 5.93, "predicted_wind_speed_10m": 11.15, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-05T02:00:00", "predicted_temperature_2m": 5.89, "predicted_wind_speed_10m": 9.19, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-05T03:00:00", "predicted_temperature_2m": 5.93, "predicted_wind_speed_10m": 7.95, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-05T04:00:00", "predicted_temperature_2m": 6.02, "predicted_wind_speed_10m": 7.53, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-05T05:00:00", "predicted_temperature_2m": 6.17, "predicted_wind_speed_10m": 7.95, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-05T06:00:00", "predicted_temperature_2m": 6.37, "predicted_wind_speed_10m": 9.19, "method": "ema", "location": "Helsinki"}
+{"time": "2026-12-05T07:00:00", "predicted_temperature_2m": 6.6, "predicted_wind_speed_10m": 11.15, "method": "ema", "location": "Helsinki"}
