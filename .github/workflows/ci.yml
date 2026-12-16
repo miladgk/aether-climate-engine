@@ -71,8 +71,6 @@ jobs:
 
       - name: Run Pytest
         env:
-          AWS_ACCESS_KEY_ID: mock
-          AWS_SECRET_ACCESS_KEY: mock
           INTEGRATION_POSTGRES_HOST: localhost
           INTEGRATION_POSTGRES_PORT: 5432
           INTEGRATION_POSTGRES_USER: aether_user
@@ -87,7 +85,7 @@ jobs:
 
       - name: Run Dependency Vulnerability Scan
         # Advisory only: reports known CVEs in pinned dependencies without failing
-        # the build, since bumping a pinned major framework version (e.g. Airflow)
+        # the build, since bumping a pinned major framework version (e.g. dbt)
         # is a deliberate, separate decision, not something a CI gate should force
         # on every push.
         run: |

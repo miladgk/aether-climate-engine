@@ -5,8 +5,6 @@
 [![PostgreSQL 15](https://img.shields.io/badge/PostgreSQL-15-blue.svg)](https://www.postgresql.org/)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![dbt Core](https://img.shields.io/badge/dbt-1.7.20-orange.svg)](https://www.getdbt.com/)
-[![Apache Airflow](https://img.shields.io/badge/airflow-2.10.5-teal.svg)](https://airflow.apache.org/)
-[![Terraform](https://img.shields.io/badge/terraform-AWS%20provider%205.x-purple.svg)](https://www.terraform.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **Aether** is an end-to-end weather-telemetry pipeline and dashboard. It pulls hourly temperature and wind data for six cities (Berlin, Tokyo, New York, London, Sydney, and Helsinki) from the Open-Meteo APIs, validates it, filters statistical outliers into a dead-letter queue, produces 48-hour forecasts with three models, and compares everything against the same hours one year earlier in a static React + Chart.js dashboard (`web/`) published on GitHub Pages.
@@ -21,7 +19,7 @@
 
 ## 🌟 Key Features
 
-- **🌐 Multi-Station Global Ingestion & Two-Speed Architecture**: Automated dual-pipeline architecture: hourly lightweight live telemetry ingestion (`pages.yml` at minute 17) for real-time readings without git churn, coupled with a daily deep analytical & ML warehouse pipeline (`scheduled_ingestion.yml` at 05:17 UTC) supporting 6 global monitoring stations (Berlin, Tokyo, New York, London, Sydney, Helsinki) via the Open-Meteo APIs, with an exponential-backoff retry mechanism and a local TTL response cache. An AWS S3 streaming connector is provided in `src/infrastructure/s3_connector.py` as cloud reference architecture.
+- **🌐 Multi-Station Global Ingestion & Two-Speed Architecture**: Automated dual-pipeline architecture: hourly lightweight live telemetry ingestion (`pages.yml` at minute 17) for real-time readings without git churn, coupled with a daily deep analytical & ML warehouse pipeline (`scheduled_ingestion.yml` at 05:17 UTC) supporting 6 global monitoring stations (Berlin, Tokyo, New York, London, Sydney, Helsinki) via the Open-Meteo APIs, with an exponential-backoff retry mechanism and a local TTL response cache.
 - **🔍 Statistical Anomaly Detection**: A local spike filter on live temperature and wind (per station): each hour is compared with a robust line fitted through the 3 hours on either side, and flagged only if it is more than 2.0 robust σ *and* more than 2.5 °C (temperature) or 12 km/h (wind) off. Normal daily peaks and gradual weather changes pass; sudden jumps are routed, with schema failures, to a Dead Letter Queue (`dead_letter_queue.dlq`).
 - **🤖 Multi-Model Machine Learning Engine**:
   - **Linear Regression**: Diurnal harmonic trend forecasting with graceful pure-Python fallback.
@@ -29,7 +27,7 @@
   - **Exponential Moving Average (EMA)**: Exponential decay memory modeling for high-responsiveness.
 - **📈 Full-Timeline YoY Comparative Analytics**: Pulls the same calendar window from one year earlier (Open-Meteo archive API), shifts it forward 365 days, and overlays it on the live and forecast curves.
 - **🎛️ Field Research Station Dashboard** (React + Vite + Chart.js, in `web/`):
-  - Animated Chart.js plots of observed, forecast and last-year data (from a static snapshot, see **Known Limitations**), with local-night shading and reference lines (0 °C / 32 °F freeze, last-year mean, 20 km/h · Beaufort 4).
+  - Animated Chart.js plots of observed, forecast and last-year data (from a static snapshot), with local-night shading and reference lines (0 °C / 32 °F freeze, last-year mean, 20 km/h · Beaufort 4).
   - All data timestamps (chart axes, tooltips, observation tape, last observation, CSV export, snapshot time) are shown in **Central European Time** (CET/CEST), converted from each station's local time with its UTC offset. Nothing is shifted to "now". Night shading on the charts still marks night *at the station* (19:00–05:59 local).
   - A header badge that says how old the data is: `generated_at_utc` from `docs/station_summary.json` with its age (e.g. "Data as of Nov 18, 17:02 CET · 29h ago"). It turns amber after 26 h and red after 72 h.
   - Station cards with a 48 h temperature sparkline and a live clock: the station's current local time (CET, JST, EST, GMT, AEDT) with a ☀/☾ marker for whether it is day or night there right now.
@@ -43,9 +41,8 @@
   - An observation tape (last 15 hours) that tags each hour as normal / elevated / severe / freezing with the reason, plus a CSV export of the whole chart window (each row stamped with `snapshot_generated_utc`).
   - Shareable URLs (`?station=…&model=…&horizon=…&temp=…&wind=…&theme=…`) and keyboard shortcuts (press `?`).
   - 12h / 24h / 48h forecast horizon switching. The chart always shows twice as many observed hours as forecast hours (96 + 48, 48 + 24, 24 + 12), on a real hourly time axis in the station's local time.
-- **🏗️ Data Warehouse & Orchestration**: Clean readings are batch-loaded into a PostgreSQL `raw_telemetry` table (with graceful fallback when the DB is down), and an **Apache Airflow** DAG wraps the daily ingestion. The **dbt Core** project provides dimensional warehouse transformation models (`stg_weather_telemetry` and `fct_daily_station_metrics`) for analytics and reporting.
-- **☁️ Infrastructure as Code (IaC)**: **Terraform** configurations for an AWS S3 bucket (with a 30-day Glacier lifecycle rule) and an RDS PostgreSQL 15 instance. Not provisioned against a live AWS account; the DB password has no default and must be supplied via `TF_VAR_db_password`.
-- **🧪 Robust Testing & Security**: Unit, smoke, integration (real PostgreSQL), E2E + cross-browser compatibility (Chromium/Firefox/WebKit via Playwright) and regression test layers via Pytest (`pytest-mock`, `moto`), a custom AST security scan (`scripts/custom_bandit.py`; Bandit itself runs as a pre-commit hook), `pip-audit` dependency/CVE scanning, and a GitHub Actions CI workflow that runs them all on every push/PR.
+- **🏗️ Data Warehouse**: Clean readings are batch-loaded into a PostgreSQL `raw_telemetry` table (with graceful fallback when the DB is down). The **dbt Core** project provides dimensional warehouse transformation models (`stg_weather_telemetry` and `fct_daily_station_metrics`) for analytics and reporting.
+- **🧪 Robust Testing & Security**: Unit, smoke, integration (real PostgreSQL), E2E + cross-browser compatibility (Chromium/Firefox/WebKit via Playwright) and regression test layers via Pytest (`pytest-mock`), a custom AST security scan (`scripts/custom_bandit.py`; Bandit itself runs as a pre-commit hook), `pip-audit` dependency/CVE scanning, and a GitHub Actions CI workflow that runs them all on every push/PR.
 
 ---
 
@@ -55,7 +52,6 @@
 flowchart TD
     subgraph Ingestion ["1. Ingestion & Storage"]
         API[Open-Meteo Forecast & Archive APIs] -->|HTTP / TTL cache| ETL[Python Ingestion Engine]
-        S3[AWS S3 Connector<br/>not wired in] -.->|boto3 stream| ETL
         ETL --> VAL[Schema Validator]
     end
 
@@ -68,7 +64,7 @@ flowchart TD
 
     subgraph Warehouse ["3. Warehouse & Transformation"]
         AD -->|Clean Data| PG[(PostgreSQL<br/>raw_telemetry)]
-        PG -.->|schema not yet aligned| DBT[dbt Core Models<br/>Staging & Core]
+        PG --> DBT[dbt Core Models<br/>Staging & Core]
     end
 
     subgraph Visualization ["4. Intelligence Delivery"]
@@ -86,7 +82,7 @@ flowchart TD
     classDef database fill:#b3e5fc,stroke:#333,stroke-width:2px,color:#333;
     classDef dashboard fill:#ce93d8,stroke:#333,stroke-width:2px,color:#333;
 
-    class S3,PG database;
+    class PG database;
     class ETL,VAL,AD,ML,ARCHIVE,DBT process;
     class JSON storage;
     class DLQ error;
@@ -103,8 +99,6 @@ flowchart TD
 ├── config.json                 # Station coordinates, ML horizons & pipeline configuration
 ├── docker-compose.yml          # Local PostgreSQL 15 + Metabase
 ├── Makefile                    # Shortcuts: data-pipeline, test, dashboard, up/down, dbt-run …
-├── dags/                       # Apache Airflow workflow DAG definitions
-│   └── daily_telemetry_ingestion.py  # Airflow daily ingestion DAG
 ├── dbt_telemetry/              # dbt Core dimensional models & staging SQL
 │   ├── dbt_project.yml
 │   └── models/
@@ -126,8 +120,7 @@ flowchart TD
 │       └── utils/              # Pure data logic + node:test unit tests (*.test.ts)
 ├── scripts/                    # Utility scripts & dashboard server
 │   ├── serve_dashboard.py      # Serves web/dist + docs/*.json on :8000 (re-runs the ETL first)
-│   ├── custom_bandit.py        # Static security analyzer script
-│   └── profile_data.py         # Statistical profiling tool for weather telemetry
+│   └── custom_bandit.py        # Static security analyzer script
 ├── src/                        # Core Python package
 │   ├── etl/
 │   │   ├── anomaly_detector.py # Local spike filter (robust line fit ±3h)
@@ -136,15 +129,11 @@ flowchart TD
 │   │   ├── utils.py            # JSON flattening helper
 │   │   └── validator.py        # Schema validation
 │   ├── infrastructure/
-│   │   ├── postgres_connector.py # SQLAlchemy / Psycopg2 batch loader
-│   │   └── s3_connector.py     # boto3 S3 streaming connector (not wired into the pipeline)
+│   │   └── postgres_connector.py # SQLAlchemy / Psycopg2 batch loader
 │   └── ml/
 │       └── predictor.py        # Linear, SMA, and EMA forecasting models
-├── terraform/                  # Infrastructure as Code
-│   ├── main.tf                 # S3 bucket (Glacier lifecycle) & RDS PostgreSQL
-│   └── variables.tf            # Inputs; db_password has no default
 └── tests/                      # Automated test suite (unit, smoke, integration, E2E)
-    ├── conftest.py             # Mock fixtures (AWS, Postgres)
+    ├── conftest.py             # Mock fixtures (Postgres)
     ├── test_extract_load.py    # Unit: ETL logic
     ├── test_predictor.py       # Unit: ML forecasting models
     ├── test_anomaly_detector.py  # Unit: spike filter (peaks/fronts kept, faults flagged)
@@ -176,7 +165,7 @@ pip install -r requirements.txt
 ```
 
 ### 3. Environment Configuration (optional)
-The pipeline reads `POSTGRES_HOST`, `POSTGRES_PORT`, `POSTGRES_USER`, `POSTGRES_PASSWORD` and `POSTGRES_DB` from the environment. Nothing loads a `.env` file automatically, and the code defaults already match `docker-compose.yml`, so you can skip this step. If you use `.env.example`, note that its `POSTGRES_USER`/`POSTGRES_DB` values (`postgres` / `telemetry_db`) do **not** match the Compose database (`aether_user` / `aether_warehouse`). Edit them before exporting.
+The pipeline reads `POSTGRES_HOST`, `POSTGRES_PORT`, `POSTGRES_USER`, `POSTGRES_PASSWORD` and `POSTGRES_DB` from the environment. Nothing loads a `.env` file automatically, and the code defaults already match `docker-compose.yml`, so you can skip this step. `.env.example` lists the same values if you want to override them.
 
 To load the data into PostgreSQL as well, start the Compose database first. Without it the pipeline still runs and skips the DB insert with a warning:
 ```bash
@@ -214,17 +203,16 @@ This project exercises several layers of the testing pyramid, each catching a di
 | **E2E** | `test_e2e_dashboard.py` | Drives the built dashboard (`web/dist`, so run `npm run build` first; the module is skipped otherwise) with Playwright: page loads, both charts paint, unit/theme toggles, station switching, and that the header shows the snapshot time and the cards show the real last-observation times. |
 | **Compatibility** | `test_e2e_dashboard.py` (parametrized) | Every E2E test above runs once per rendering engine — **Chromium, Firefox, WebKit/Safari** — so a browser-specific CSS/JS quirk fails on that one engine instead of going unnoticed. Any engine not installed is skipped individually. |
 | **Regression** | the full suite, run in CI on every push/PR | Re-runs everything above automatically so a change can't silently break a previously-working feature. |
-| **Security (SAST)** | `scripts/custom_bandit.py` | Small AST check on Python under `src/` only: string literals assigned to names containing `password`/`secret`/`key`, and calls to `eval`/`exec`. Terraform, YAML and Compose files are not scanned. |
-| **Dependency / SCA Scanning** | `pip-audit` (CI step) | Scans every *third-party* package actually installed (`apache-airflow`, `protobuf`, `pytest`, etc.) against the PyPA Advisory Database for known CVEs — catches vulnerable dependencies that SAST never looks at. Advisory only: reports findings in the CI log without failing the build, since upgrading a pinned framework version (e.g. Airflow) is a deliberate decision, not something a gate should force on every push. |
+| **Security (SAST)** | `scripts/custom_bandit.py` | Small AST check on Python under `src/` only: string literals assigned to names containing `password`/`secret`/`key`, and calls to `eval`/`exec`. |
+| **Dependency / SCA Scanning** | `pip-audit` (CI step) | Scans every *third-party* package actually installed (`SQLAlchemy`, `dbt-postgres`, `pytest`, etc.) against the PyPA Advisory Database for known CVEs — catches vulnerable dependencies that SAST never looks at. Advisory only: reports findings in the CI log without failing the build, since upgrading a pinned framework version (e.g. dbt) is a deliberate decision, not something a gate should force on every push. |
 
 Run everything:
 ```bash
 # Full suite (unit + smoke + integration where a DB is reachable + E2E where a browser is installed)
-# Always pass tests/: a bare `pytest` also collects the vendored bandit/ checkout and errors out.
 pytest tests/ -v
 
 # Just the integration tests, against a local Postgres container:
-docker run -d -p 5432:5432 \
+docker run -d -p 127.0.0.1:5432:5432 \
   -e POSTGRES_USER=aether_user -e POSTGRES_PASSWORD=aether_password \
   -e POSTGRES_DB=aether_warehouse postgres:15
 pytest tests/test_integration_postgres.py -v
@@ -245,9 +233,8 @@ The CI workflow (`.github/workflows/ci.yml`) spins up a real Postgres service co
 
 ### Dependency Governance & CI Alignment
 
-Aether's continuous integration aligns version constraints across complex data engineering dependencies (dbt Core, Apache Airflow, and Protobuf):
-- Isolated compatible dependency bounds for `protobuf` (`4.25.x`) ensuring both `dbt-postgres` and `apache-airflow` operate without serialization conflicts.
-- Upgraded `apache-airflow` 2.10.x and `dbt-postgres` 1.7.x releases verified against PostgreSQL 15.
+Aether's continuous integration pins the versions of its main dependencies:
+- `dbt-postgres` 1.7.x, verified against PostgreSQL 15.
 - Pinned CI execution environment to `ubuntu-24.04` for consistent Playwright cross-browser driver execution across Chromium, Firefox, and WebKit.
 
 ---
@@ -264,16 +251,6 @@ dbt run
 dbt test
 dbt docs generate && dbt docs serve
 ```
-
----
-
-## ⚠️ Known Limitations
-
-- **Reference Cloud Scaffolding:** S3 streaming connectors and Airflow DAGs are provided as reference blueprints and are not deployed against live cloud accounts.
-- **Static Dashboard Snapshot:** The GitHub Pages dashboard serves static precomputed datasets; it displays dataset age via a freshness indicator. Only station clocks and day/night indicators are live.
-- **Leap Years:** The YoY baseline utilizes a 365-day calendar shift.
-- **Daylight Saving Time:** UTC offsets from Open-Meteo are station-specific; DST transitions inside a 96-hour window are normalized at the station's latest recorded offset.
-- **Anomaly Filter Scope:** Outlier filtering operates on live telemetry; historical baselines are preserved verbatim.
 
 ---
 

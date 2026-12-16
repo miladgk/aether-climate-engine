@@ -22,7 +22,6 @@ def test_core_modules_import():
     import src.etl.utils  # noqa: F401
     import src.ml.predictor  # noqa: F401
     import src.infrastructure.postgres_connector  # noqa: F401
-    import src.infrastructure.s3_connector  # noqa: F401
 
 
 def test_config_json_is_valid_and_complete():

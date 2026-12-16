@@ -31,7 +31,7 @@ First off, thank you for considering contributing to Aether! It's people like yo
    ```bash
    pytest tests/
    ```
-   Always pass `tests/`. A bare `pytest` also collects the vendored `bandit/` checkout and fails with import errors. The PostgreSQL integration tests skip automatically unless a database is reachable (`docker compose up -d postgres`), and each E2E browser engine is skipped if it isn't installed. CI runs all 50 tests (plus the UI unit tests via `npm test` in `web/`).
+   The PostgreSQL integration tests skip automatically unless a database is reachable (`docker compose up -d postgres`), and each E2E browser engine is skipped if it isn't installed. CI runs all 49 tests (plus the UI unit tests via `npm test` in `web/`).
 4. Run the custom static security check (it scans Python under `src/` only):
    ```bash
    python3 scripts/custom_bandit.py
