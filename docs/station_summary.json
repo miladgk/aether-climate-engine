@@ -1,27 +1,27 @@
 {
-  "generated_at_utc": "2026-12-27T11:54:00Z",
+  "generated_at_utc": "2026-12-28T14:31:42Z",
   "stations": {
     "Berlin": {
       "utc_offset_seconds": 3600,
       "timezone": "Europe/Berlin",
       "timezone_abbreviation": "GMT+1",
       "observed_hours": 96,
-      "observed_until": "2026-12-27T12:00",
+      "observed_until": "2026-12-28T15:00",
       "holdout_hours": 24,
       "holdout_mae": {
         "linear": {
-          "temp_mae": 1.34,
-          "wind_mae": 9.65,
+          "temp_mae": 2.33,
+          "wind_mae": 3.44,
           "n": 24
         },
         "sma": {
-          "temp_mae": 1.42,
-          "wind_mae": 8.69,
+          "temp_mae": 1.4,
+          "wind_mae": 3.24,
           "n": 24
         },
         "ema": {
-          "temp_mae": 1.25,
-          "wind_mae": 8.03,
+          "temp_mae": 1.22,
+          "wind_mae": 3.44,
           "n": 24
         }
       },
@@ -34,22 +34,22 @@
       "timezone": "Asia/Tokyo",
       "timezone_abbreviation": "GMT+9",
       "observed_hours": 96,
-      "observed_until": "2026-12-27T20:00",
+      "observed_until": "2026-12-28T23:00",
       "holdout_hours": 24,
       "holdout_mae": {
         "linear": {
-          "temp_mae": 1.34,
-          "wind_mae": 4.69,
+          "temp_mae": 2.4,
+          "wind_mae": 2.6,
           "n": 24
         },
         "sma": {
-          "temp_mae": 1.73,
-          "wind_mae": 4.71,
+          "temp_mae": 1.59,
+          "wind_mae": 2.23,
           "n": 24
         },
         "ema": {
-          "temp_mae": 1.22,
-          "wind_mae": 4.36,
+          "temp_mae": 1.99,
+          "wind_mae": 2.35,
           "n": 24
         }
       },
@@ -62,22 +62,22 @@
       "timezone": "America/New_York",
       "timezone_abbreviation": "GMT-5",
       "observed_hours": 96,
-      "observed_until": "2026-12-27T06:00",
+      "observed_until": "2026-12-28T09:00",
       "holdout_hours": 24,
       "holdout_mae": {
         "linear": {
-          "temp_mae": 5.89,
-          "wind_mae": 11.17,
+          "temp_mae": 9.12,
+          "wind_mae": 15.97,
           "n": 24
         },
         "sma": {
-          "temp_mae": 3.48,
-          "wind_mae": 9.79,
+          "temp_mae": 4.03,
+          "wind_mae": 15.74,
           "n": 24
         },
         "ema": {
-          "temp_mae": 3.72,
-          "wind_mae": 8.61,
+          "temp_mae": 4.42,
+          "wind_mae": 15.52,
           "n": 24
         }
       },
@@ -90,22 +90,22 @@
       "timezone": "Europe/London",
       "timezone_abbreviation": "GMT",
       "observed_hours": 96,
-      "observed_until": "2026-12-27T11:00",
+      "observed_until": "2026-12-28T14:00",
       "holdout_hours": 24,
       "holdout_mae": {
         "linear": {
-          "temp_mae": 5.32,
-          "wind_mae": 2.8,
+          "temp_mae": 5.15,
+          "wind_mae": 5.34,
           "n": 24
         },
         "sma": {
-          "temp_mae": 4.58,
-          "wind_mae": 3.63,
+          "temp_mae": 3.78,
+          "wind_mae": 6.96,
           "n": 24
         },
         "ema": {
-          "temp_mae": 4.7,
-          "wind_mae": 5.14,
+          "temp_mae": 2.33,
+          "wind_mae": 7.02,
           "n": 24
         }
       },
@@ -118,22 +118,22 @@
       "timezone": "Australia/Sydney",
       "timezone_abbreviation": "GMT+11",
       "observed_hours": 96,
-      "observed_until": "2026-12-27T22:00",
+      "observed_until": "2026-12-29T01:00",
       "holdout_hours": 24,
       "holdout_mae": {
         "linear": {
-          "temp_mae": 2.59,
-          "wind_mae": 5.67,
+          "temp_mae": 2.31,
+          "wind_mae": 6.37,
           "n": 24
         },
         "sma": {
-          "temp_mae": 1.68,
-          "wind_mae": 3.71,
+          "temp_mae": 1.35,
+          "wind_mae": 5.07,
           "n": 24
         },
         "ema": {
-          "temp_mae": 1.88,
-          "wind_mae": 3.03,
+          "temp_mae": 1.13,
+          "wind_mae": 3.46,
           "n": 24
         }
       },
@@ -146,23 +146,23 @@
       "timezone": "Europe/Helsinki",
       "timezone_abbreviation": "GMT+2",
       "observed_hours": 96,
-      "observed_until": "2026-12-27T13:00",
+      "observed_until": "2026-12-28T16:00",
       "holdout_hours": 24,
       "holdout_mae": {
         "linear": {
-          "temp_mae": 0.64,
-          "wind_mae": 6.94,
-          "n": 24
+          "temp_mae": 0.8,
+          "wind_mae": 12.86,
+          "n": 23
         },
         "sma": {
-          "temp_mae": 0.71,
-          "wind_mae": 9.45,
-          "n": 24
+          "temp_mae": 0.47,
+          "wind_mae": 7.7,
+          "n": 23
         },
         "ema": {
-          "temp_mae": 0.61,
-          "wind_mae": 12.12,
-          "n": 24
+          "temp_mae": 0.37,
+          "wind_mae": 8.0,
+          "n": 23
         }
       },
       "latitude": 60.16998,
